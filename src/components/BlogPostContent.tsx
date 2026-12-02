@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import AnimateOnScroll from '@/components/AnimateOnScroll';
 import { Link } from '@/i18n/config';
 import MarkdownBlocks from '@/components/MarkdownBlocks';
+import { FollowOnGoogle } from '@/components/FollowOnGoogle';
 
 interface BlogPost {
   slug: string;
@@ -267,6 +268,13 @@ export default function BlogPostContent({ post }: { post: BlogPost }) {
               </div>
             </div>
           </AnimateOnScroll>
+        </div>
+      </section>
+
+      {/* Preferred source */}
+      <section className="bg-paper pb-12 nav:pb-16">
+        <div className="mx-auto w-full max-w-site px-4 md:px-6">
+          <FollowOnGoogle variant="block" />
         </div>
       </section>
 
