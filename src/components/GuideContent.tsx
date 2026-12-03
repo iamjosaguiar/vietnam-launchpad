@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import AnimateOnScroll from '@/components/AnimateOnScroll';
 import { Link } from '@/i18n/config';
 import MarkdownBlocks from '@/components/MarkdownBlocks';
+import Accordion from '@/components/ui/Accordion';
 import { ctaLabelForHref } from '@/lib/analytics';
 
 // ─── Inline CTA components ────────────────────────────────────────────────────
@@ -68,6 +69,7 @@ interface Guide {
   ctaSecondaryLink?: string;
   ctaSecondaryText?: string;
   inlineCtas?: boolean;
+  faqs?: { q: string; a: string }[];
 }
 
 interface TocItem {
@@ -100,6 +102,14 @@ function extractToc(content: string): TocItem[] {
     }
   }
   return items;
+}
+
+/** True when a FAQ question already appears in the markdown as a heading or bold line. */
+function faqsRepeatInContent(content: string, faqs: { q: string }[]): boolean {
+  const lines = new Set(
+    content.split('\n').map((line) => line.replace(/^#{1,6}\s+/, '').replace(/^\*\*(.+)\*\*$/, '$1').trim()),
+  );
+  return faqs.some((faq) => lines.has(faq.q.trim()));
 }
 
 // One calm chip tone for every category (no per-category hues).
@@ -146,6 +156,7 @@ export default function GuideContent({ guide, topWidget }: { guide: Guide; topWi
   const total = sections.length;
   const cta1At = Math.max(1, Math.floor(total * 0.33));
   const cta2At = Math.max(cta1At + 1, Math.floor(total * 0.65));
+  const faqs = guide.faqs && guide.faqs.length > 0 && !faqsRepeatInContent(guide.content, guide.faqs) ? guide.faqs : [];
 
   useEffect(() => {
     const handleScroll = () => {
@@ -304,6 +315,17 @@ export default function GuideContent({ guide, topWidget }: { guide: Guide; topWi
                   </div>
                 ))}
               </div>
+
+              {/* FAQs: same guide.faqs that feed the FAQPage JSON-LD */}
+              {faqs.length > 0 && (
+                <div className="mt-16 max-w-measure">
+                  <h2 className="mb-8 font-display text-step-2 font-semibold text-ink nav:text-step-4">Frequently Asked Questions</h2>
+                  <Accordion
+                    questionAs="h3"
+                    items={faqs.map((faq) => ({ question: faq.q, answer: <p>{faq.a}</p> }))}
+                  />
+                </div>
+              )}
 
               {/* Last Updated Footer */}
               <div className="mt-16 pt-8 border-t border-hairline flex flex-wrap gap-2 items-center justify-between text-sm text-muted">
