@@ -3,6 +3,7 @@ import { getLeadRecipients } from '@/lib/lead-recipients';
 import type { LeadEnv } from '@/server/env';
 import { escapeHtml, leadSubject, sendAutoReply, sendMail } from '@/lib/lead-email';
 import { formatLeadPhone } from '@/lib/lead-phone';
+import { enquiryTypeLabel, parseEnquiryType } from '@/lib/enquiry-type';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -33,6 +34,7 @@ export async function POST(request: Request, env: LeadEnv): Promise<Response> {
     const timeline = oneLine(body.timeline, 80);
     const nationality = oneLine(body.nationality, 80);
     const message = block(body.situation || body.message, 5000);
+    const enquiryType = parseEnquiryType(body.enquiryType);
 
     if (!name || !email || !service) {
       return Response.json(
@@ -44,6 +46,14 @@ export async function POST(request: Request, env: LeadEnv): Promise<Response> {
     if (!EMAIL_RE.test(email)) {
       return Response.json({ error: 'Enter a valid email address.' }, { status: 400 });
     }
+
+    if (!enquiryType) {
+      return Response.json(
+        { error: 'Select what best describes your enquiry.' },
+        { status: 400 }
+      );
+    }
+    const enquiry = enquiryTypeLabel(enquiryType);
 
     const SENDGRID_API_KEY = env.SENDGRID_API_KEY;
     const TO_EMAILS = getLeadRecipients(env.CONTACT_EMAIL);
@@ -60,6 +70,7 @@ export async function POST(request: Request, env: LeadEnv): Promise<Response> {
     const safe = {
       name: escapeHtml(name),
       email: escapeHtml(email),
+      enquiry: escapeHtml(enquiry),
       phone: phone.html,
       company: escapeHtml(company || 'Not provided'),
       companyType: escapeHtml(companyType || 'Not provided'),
@@ -75,6 +86,7 @@ export async function POST(request: Request, env: LeadEnv): Promise<Response> {
     const emailText = [
       'New Contact Form Submission',
       '',
+      `Enquiry type: ${enquiry} (${enquiryType})`,
       `Name: ${name}`,
       `Email: ${email}`,
       `Phone: ${phone.text}`,
@@ -92,6 +104,7 @@ export async function POST(request: Request, env: LeadEnv): Promise<Response> {
     ].join('\n');
     const emailBody = `
       <h2>New Contact Form Submission</h2>
+      <p><strong>Enquiry type:</strong> ${safe.enquiry} (${enquiryType})</p>
       <p><strong>Name:</strong> ${safe.name}</p>
       <p><strong>Email:</strong> ${safe.email}</p>
       <p><strong>Phone:</strong> ${safe.phone}</p>
