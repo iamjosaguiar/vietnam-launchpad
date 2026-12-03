@@ -780,15 +780,18 @@ Don't risk fines, insurance issues, or legal complications. Get your driver's li
   },
   'how-to-legally-teach-english-in-vietnam': {
     slug: 'how-to-legally-teach-english-in-vietnam',
-    title: 'How to Legally Teach English in Vietnam: Complete Guide for 2026',
+    title: 'How to Legally Teach English in Vietnam: Work Permit and TRC Steps',
     metaTitle: 'How to Legally Teach English in Vietnam',
-    excerpt: 'Everything you need to know about teaching English legally in Vietnam, from work permits to visa requirements and finding legitimate teaching positions.',
+    excerpt: 'How to teach English legally in Vietnam: the qualifications you need, the employer-sponsored work permit and TRC, and mistakes that risk your status.',
     author: 'Vietnam Launchpad Team',
     date: '2025-01-09',
+    lastUpdated: '2026-12-03',
     readTime: '10 min read',
     category: 'Work Permits',
     content: `
-Vietnam has become one of the most popular destinations for English teachers in Southeast Asia. With a booming economy and strong emphasis on English education, there's high demand for qualified teachers. However, teaching legally in Vietnam requires proper documentation and understanding of local regulations.
+Teaching English in Vietnam legally requires proper documentation and an understanding of local regulations. This guide walks through the qualifications, documents, work permit and TRC steps in order.
+
+> We don't offer job placement or recruitment. If you already have a job offer, we can help with the work permit, TRC and visa paperwork.
 
 ## Legal Requirements Overview
 
@@ -803,23 +806,23 @@ To teach English legally in Vietnam, you need three essential documents:
 ## Minimum Qualifications Required
 
 ### Educational Requirements
-- **Bachelor's Degree** (in any field) - This is mandatory
-- **TEFL/TESOL/CELTA Certificate** (120 hours minimum) - Required by most schools
-- **Teaching Experience** - Preferred but not always required for entry-level positions
+- **Degree:** a college degree (cao đẳng) or higher in any field is the standard for language centre teachers under Circular 21/2018/TT-BGDĐT Article 18. International schools and universities may set higher requirements.
+- **Teaching certificate:** a suitable teaching certificate, such as a TEFL, TESOL or CELTA, is required. Most schools ask for at least 120 hours.
+- **Teaching experience:** preferred but not always required for entry-level positions.
 
-### Alternative Path
-If you don't have a bachelor's degree, you need **5+ years of relevant work experience** in your field, which must be documented and verified. This path is more challenging and not accepted by all employers.
+### What About Experience Instead of a Degree?
+Decree 393/2026/ND-CP, in force from 5 December 2026, lets experts qualify with a university degree or equivalent and at least 2 years' relevant experience (Article 4.3(a)), or with at least 5 years' relevant experience (Article 4.3(e)). Article 4.3(e) does not require a degree. This is a general expert category, not a teaching workaround. An expert who teaches at an education institution must also meet the education sector standards (Article 4.3(đ)), so language centre teachers still need the Circular 21 degree and teaching certificate.
 
 ## Step-by-Step Process to Teach Legally
 
-### Step 1: Secure a Job Offer
-Before applying for a work permit, you need a confirmed job offer from a Vietnamese employer (school, language center, or university).
+### Step 1: Have a Job Offer From a Licensed Employer
 
-**What to look for in employers:**
+A work permit is employer-sponsored, so you need a confirmed job offer from a Vietnamese employer (school, language centre or university) before a work permit application can be filed. The employer applies on your behalf.
+
+**Check the employer before you sign:**
 - Registered business with legal authority to hire foreigners
-- Willingness to sponsor your work permit
+- Willing to sponsor your work permit
 - Clear contract terms and salary
-- Good reputation (check reviews from other foreign teachers)
 
 **Red flags:**
 - Promises to "handle everything" without explaining the work permit process
@@ -831,8 +834,8 @@ Before applying for a work permit, you need a confirmed job offer from a Vietnam
 
 **For Work Permit Application:**
 1. Valid passport (minimum 6 months validity)
-2. Bachelor's degree certificate (notarized and legalized)
-3. Criminal background check from home country (within last 6 months, notarized and legalized)
+2. Degree certificate, college level or higher (notarised and legalised)
+3. Criminal record certificate issued no more than 6 months before the work permit is filed (Decree 393/2026 Article 19.4), notarised and legalised
 4. Health certificate from Vietnamese hospital
 5. 2 passport-sized photos (4x6cm, white background)
 6. Work contract from Vietnamese employer
@@ -848,22 +851,17 @@ This process can take 4-8 weeks, so start early!
 
 ### Step 3: Apply for Work Permit
 
-Your employer will submit the work permit application to the Department of Labor. The process takes approximately **2 months**.
+Your employer submits the work permit application at least 10 working days and no more than 60 days before your expected start date (Decree 393/2026/ND-CP Article 23.1). Once the dossier is complete, the authority has **10 working days** to issue the permit. If it refuses, it must reply in writing within 3 working days (Article 23.3).
 
-**Timeline:**
-- Week 1-2: Employer submits application
-- Week 3-6: Government review and processing
-- Week 7-8: Approval and work permit issuance
-
-**Cost:** $650-$850 (depending on location - Hanoi, HCMC, or other provinces)
+**Official government fee:** VND 600,000 for an application filed in person or by post, or VND 0 for one filed online.
 
 ### Step 4: Obtain Temporary Residence Card (TRC)
 
 Once you have your work permit, you can apply for a TRC, which allows you to stay in Vietnam for up to 2 years.
 
-**Timeline:** 2-3 weeks after work permit approval
+**Timeline:** 5 working days from a complete application, once your work permit is approved
 
-**Cost:** $350-$550
+**Official government fee:** USD 145 for a TRC valid for up to 2 years. Longer cards have higher official fees.
 
 **Benefits of TRC:**
 - No need for visa runs
@@ -872,15 +870,15 @@ Once you have your work permit, you can apply for a TRC, which allows you to sta
 - Shows stability to landlords
 - Required for long-term contracts
 
-### Step 5: Start Teaching Legally!
+### Step 5: Keep Your Status Valid
 
-With your work permit and TRC, you can now legally teach in Vietnam.
+With your work permit and TRC in place, you can teach legally for the employer named on your permit. Keep both documents current and start renewals early (see Renewal Process below).
 
 ## Common Scenarios & Solutions
 
 ### Scenario 1: "I'm already in Vietnam on a tourist visa"
 You can convert to a work permit, but you'll need to:
-1. Secure a job offer
+1. Have a job offer from a licensed employer who will sponsor your work permit
 2. Apply for a business visa (3 months)
 3. Complete work permit application process while in Vietnam
 4. Convert to TRC once work permit is approved
@@ -918,11 +916,10 @@ If you're teaching for a foreign company (not Vietnamese) while physically in Vi
 
 ## Benefits of Teaching Legally
 
-### Professional Benefits
-- Protection under Vietnamese labor law
+### Employment Protections
+- Protection under Vietnamese labour law
 - Proper contracts with legal recourse
-- Access to better-paying positions
-- Career advancement opportunities
+- A clear record with the authorities when you renew your work permit
 - References and work history documentation
 
 ### Personal Benefits
@@ -962,23 +959,23 @@ Read your contract carefully. Understand:
 - Benefits and allowances
 
 ### 5. Not Planning for Document Timing
-Start the document legalization process **before** arriving in Vietnam. This can take 2-3 months and is difficult to do from Vietnam.
+Start the document legalisation process **before** arriving in Vietnam. How long it takes depends on your home country, and it is difficult to do from Vietnam. Decree 393 does not set a time for this.
 
 ## Renewal Process
 
 Work permits are valid for **2 years** (matching your contract length). To renew:
 
-1. Start process 2-3 months before expiration
+1. Plan so the renewal can be filed at least 10 working days and no more than 90 days before your permit expires (Decree 393/2026/ND-CP Article 29.1)
 2. Provide updated documents (new health check, possibly new background check)
 3. Renew employment contract
 4. Submit renewal application
-5. Receive new work permit (usually 1-2 months process)
+5. Receive your renewed work permit: the authority has 5 working days from a complete dossier (Article 29.3)
 
 Many teachers renew with the same employer, which simplifies the process.
 
 ## How We Can Help
 
-At Vietnam Launchpad, we specialize in work permit applications for English teachers:
+At Vietnam Launchpad, we handle work permit and TRC applications for English teachers who already have a job offer from a licensed employer. We don't offer job placement or recruitment.
 
 **Our Services Include:**
 - Eligibility assessment
@@ -990,22 +987,20 @@ At Vietnam Launchpad, we specialize in work permit applications for English teac
 - Follow-up with authorities
 - Renewal reminders and assistance
 
-**Pricing:** $650-$850 (varies by location)
+**Official processing times:** 10 working days for the work permit and 5 working days for the TRC, each from a complete dossier. Document preparation comes first, and how long it takes varies by country.
 
-**Timeline:** 2 months for work permit + 2-3 weeks for TRC
-
-[Contact us](/contact) for a free consultation about your teaching plans in Vietnam.
+Already have an offer? [Contact us](/contact) for a free consultation about your work permit and TRC.
 
 ## Frequently Asked Questions
 
 **Q: Can I teach in Vietnam without a degree?**
-A: Very difficult. You need either a bachelor's degree OR 5+ years of documented, relevant work experience. Most schools require a degree.
+A: Not without any degree. Language centre teachers need a college degree (cao đẳng) or higher plus a suitable teaching certificate (Circular 21/2018/TT-BGDĐT Article 18). Decree 393/2026/ND-CP has a general expert category for people with at least 5 years' relevant experience (Article 4.3(e), which does not require a degree), but it is not a teaching workaround: an expert who teaches at an education institution must also meet the education sector standards (Article 4.3(đ)). International schools and universities may require more.
 
 **Q: Do I need to be a native English speaker?**
-A: No, but you need to be fluent. Non-native speakers from countries like Philippines, South Africa, and European countries successfully teach in Vietnam. Some schools prefer native speakers, but many accept fluent non-native speakers.
+A: No. Circular 21/2018/TT-BGDĐT sets two standards for foreign teachers at language centres. Native-speaker teachers need a college degree or higher and a suitable teaching certificate (Article 18.5). Other foreign teachers need one of three combinations: a college degree or higher in foreign language teaching; a college degree or higher in a foreign language plus a teaching certificate; or a college degree or higher in any field, plus language proficiency at level 5 or equivalent on Vietnam's 6-level foreign language framework, plus a teaching certificate (Article 18.6). Circular 21 does not list countries, so ask your employer which standard it will apply to you.
 
 **Q: Can I get a work permit before finding a job?**
-A: No, you need an employer to sponsor your work permit. The employer must apply on your behalf.
+A: No. A work permit is employer-sponsored, so you need a job offer from a licensed employer first. The employer must apply on your behalf.
 
 **Q: What happens if I teach illegally?**
 A: Penalties include:
@@ -1019,25 +1014,23 @@ A: Penalties include:
 A: Your spouse can get a dependent visa based on your TRC, but they need their own work permit to work legally. They cannot work based on your work permit alone.
 
 **Q: Is it worth going through the legal process?**
-A: Absolutely. The peace of mind, better job opportunities, higher pay, and legal protection far outweigh the initial effort and cost.
+A: Yes. Teaching on a valid work permit and TRC protects you from deportation, fines and re-entry bans, gives you a contract with legal recourse under Vietnamese labour law, and lets you stay without visa runs.
 
 ## Final Thoughts
 
-Teaching English in Vietnam legally opens doors to a rewarding career in one of Southeast Asia's most dynamic countries. While the process requires patience and proper documentation, the benefits far exceed the effort.
+Teaching English in Vietnam legally takes patience and proper documentation, but it protects you, your employer and your right to stay in the country.
 
 The key is to:
 1. Start document preparation early
-2. Work with reputable employers
+2. Check that your employer is licensed to sponsor foreign teachers
 3. Get professional help with work permits
 4. Never compromise on legal status
 
-Vietnam's education sector continues to grow, creating excellent opportunities for qualified teachers who follow the proper legal channels.
-
-Ready to start your teaching journey in Vietnam? [Contact Vietnam Launchpad](/contact) for expert assistance with your work permit and TRC application.
+Already have a job offer from a licensed school? [Contact Vietnam Launchpad](/contact) for help with your work permit and TRC application. We don't offer job placement or recruitment.
 
 ---
 
-*Last updated: January 2026. Visa and work permit regulations can change. Always verify current requirements with official sources or professional consultants.*
+*Visa and work permit regulations can change. Always verify current requirements with official sources or professional consultants.*
     `
   },
 

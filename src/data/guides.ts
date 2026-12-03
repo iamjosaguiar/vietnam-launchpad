@@ -1789,22 +1789,24 @@ The main genuine concerns are healthcare access as you age, the tax implications
 
   'working-in-vietnam': {
     slug: 'working-in-vietnam',
-    title: 'Working in Vietnam as a Foreigner: Jobs, Work Permits, and Career Guide 2026',
-    metaTitle: 'Working in Vietnam as a Foreigner',
-    subtitle: 'What jobs expats actually get, what the legal requirements are, and what you can realistically earn',
-    excerpt: "Working legally in Vietnam requires a work permit - but the process, eligibility, and options differ widely by profession and employer. This guide covers the full picture.",
+    title: 'Working in Vietnam as a Foreigner: Work Permits and Legal Requirements',
+    metaTitle: 'Working in Vietnam: Legal Right to Work',
+    subtitle: 'Who needs a work permit, who is exempt, how the employer-sponsored process works, and how tax affects your pay',
+    excerpt: 'Working legally in Vietnam needs a work permit or an exemption. Who needs one, who is exempt, how the employer applies and which documents you need.',
     author: 'Vietnam Launchpad',
     date: '2026-01-15',
-    lastUpdated: '2026-10-26',
+    lastUpdated: '2026-12-03',
     readTime: '12 min read',
     category: 'Work & Business',
-    ctaTitle: 'Need a Work Permit in Vietnam?',
-    ctaBody: "We handle the full work permit process - from exemption certificates to full permit applications - with a 98% approval rate.",
+    ctaTitle: 'Already Have a Job Offer in Vietnam?',
+    ctaBody: "We prepare and file work permits, exemption certificates and TRC applications for people who already have a job offer or qualify for an exemption. We don't offer job placement or recruitment.",
     ctaLink: '/services/work-permit',
     ctaLinkText: 'View Work Permit Service',
     ctaSecondaryLink: '/contact',
     ctaSecondaryText: 'Book a Free Consultation',
-    content: `## The Legal Foundation
+    content: `> **About this guide:** This guide is about the legal right to work in Vietnam, not about finding a job. We don't offer job placement or recruitment. If you already have a job offer, we can help with the work permit, TRC and visa paperwork.
+
+## The Legal Foundation
 
 Working in Vietnam legally requires a **work permit (Giay Phep Lao Dong)**. This applies to almost all foreign nationals employed by a Vietnamese entity or operating a business in Vietnam.
 
@@ -1846,32 +1848,32 @@ Exemption rules and paperwork change often, so confirm your case with a licensed
 
 ---
 
-## What Jobs Expats Actually Get
+## Common Sponsorship Categories for Foreign Workers
 
-### English Language Teaching (Largest Category)
+Work permits are issued for a specific employer and position, so the sector you work in shapes the documents and qualifications your employer will need to show. The categories below are background on where foreign workers are commonly sponsored. They are not a list of vacancies.
 
-The single largest source of expat employment in Vietnam. Demand is consistent and nationwide.
+### English Language Teaching
+
+The largest category of expat employment in Vietnam.
 
 **Requirements:**
-- Bachelor's degree (any subject)
-- TEFL/TESOL/CELTA certificate (120+ hours)
-- Clean criminal background check (apostilled)
-- In some cases: native English speaker from a "Schedule 1" country (USA, UK, Australia, Canada, NZ, South Africa, Ireland)
+- For language centres: a college degree (cao đẳng) or higher in any subject and a suitable teaching certificate, such as a TEFL, TESOL or CELTA (Circular 21/2018/TT-BGDĐT Article 18)
+- Native-speaker teachers and other foreign teachers meet different standards under Circular 21 Article 18.5 and Article 18.6
+- Criminal record certificate (apostilled), issued no more than 6 months before the work permit is filed (Decree 393/2026/ND-CP Article 19.4)
+- International schools and universities may set higher requirements
 
-**Who hires:** Language centres (ILA, Anh Van Hoi Viet-My, British Council), international schools, universities, private tutoring.
+**Typical sponsoring employers:** Language centres, international schools and universities. Private tutoring has no sponsoring employer behind it.
 
 **Salary range:**
-- Language centres: $1,500-2,500/month (with accommodation often included)
-- International schools: $2,000-4,000/month + benefits
-- Private tutoring: $20-50/hour depending on level and location
+- Language centres: $1,500 to $2,500/month (with accommodation often included)
+- International schools: $2,000 to $4,000/month + benefits
+- Private tutoring: $20 to $50/hour depending on level and location
 
-> For a detailed breakdown of teaching requirements, see our blog post: [How to Legally Teach English in Vietnam](/blog/how-to-legally-teach-english-in-vietnam).
+> For the full legal requirements, including rules for non-native speakers and UK citizens, see our [Teaching English in Vietnam guide](/guides/teaching-english-vietnam).
 
 ---
 
 ### Technology and IT
-
-Vietnam's tech sector is growing fast. Ho Chi Minh City has a genuine startup ecosystem centred around District 2 and Binh Thanh.
 
 **Roles commonly held by expats:**
 - Senior software engineers and architects
@@ -1879,54 +1881,49 @@ Vietnam's tech sector is growing fast. Ho Chi Minh City has a genuine startup ec
 - Startup founders
 - Remote engineers working for foreign companies
 
-**Companies:** FPT Software, VinTech, Tiki, Momo, Grab Vietnam, and dozens of foreign tech company Vietnam offices.
-
 **Salary range:**
-- Senior developer at a Vietnamese company: $2,000-5,000/month
-- Product/engineering manager: $3,000-7,000/month
+- Senior developer at a Vietnamese company: $2,000 to $5,000/month
+- Product/engineering manager: $3,000 to $7,000/month
 - Remote workers for foreign companies: dependent on employer's pay scale
 
 ---
 
 ### Finance, Banking, and Professional Services
 
-Vietnam's expanding financial sector employs a smaller number of senior foreign professionals:
+A smaller number of senior foreign professionals are sponsored in this sector, mostly by international banks, private equity and venture capital firms in HCMC, and the Big 4 accounting firms.
 
-- Investment banking: Limited positions, mostly at international banks (HSBC, Standard Chartered, Citibank Vietnam offices)
-- Private equity and venture capital: Small but growing scene in HCMC
-- Accounting and audit: Big 4 firms (PwC, Deloitte, KPMG, EY) all have Vietnam offices
-- Legal: Typically requires a Vietnam law degree or special government permission to practice Vietnamese law; most expat lawyers work in international law firms advising on cross-border matters
+- Legal: Typically requires a Vietnam law degree or special government permission to practise Vietnamese law; most expat lawyers work in international law firms advising on cross-border matters
 
-**Salary range:** Highly variable. Senior positions at international firms: $5,000-15,000+/month with packages.
+**Salary range:** Highly variable. Senior positions at international firms: $5,000 to $15,000+/month with packages.
 
 ---
 
 ### Hospitality and Tourism
 
-Vietnam's hospitality sector employs many expats, particularly in management roles:
+Foreign workers in hospitality are mostly sponsored for management roles:
 
-- Hotel and resort management (particularly luxury properties: Marriott, IHG, Accor, Four Seasons all have Vietnam properties)
+- Hotel and resort management, particularly at luxury properties
 - Restaurant management and chefs
 - Tour operations and travel management
 
-**Salary range:** Varies widely. Hotel GM roles at 5-star properties: $5,000-15,000/month with accommodation. Restaurant roles: $1,500-3,000/month.
+**Salary range:** Varies widely. Hotel GM roles at 5-star properties: $5,000 to $15,000/month with accommodation. Restaurant roles: $1,500 to $3,000/month.
 
 ---
 
 ### Education (Beyond English Teaching)
 
-International schools employ foreign nationals in many roles beyond classroom teaching:
+International schools also sponsor foreign nationals in roles beyond classroom English teaching:
 
 - Curriculum coordinators and vice principals
 - PE, Music, Art, Science teachers
-- School counselors and psychologists
+- School counsellors and psychologists
 - IT and learning technology staff
 
-**Salary range:** $2,500-5,000/month depending on role and school, often with housing allowance and relocation package.
+**Salary range:** $2,500 to $5,000/month depending on role and school, often with housing allowance and relocation package.
 
 ---
 
-### Starting Your Own Business
+## Starting Your Own Business
 
 Many expats choose to operate their own business rather than seek employment. Vietnam allows 100% foreign-owned companies (typically as a Limited Liability Company).
 
@@ -1979,7 +1976,7 @@ Corporate package quality has declined over the years as Vietnam matures as a ma
 **For the employee:**
 - Passport (valid 12+ months remaining)
 - Degree certificate (apostilled and notarised)
-- Professional experience documentation (typically 3+ years in the field)
+- Professional experience documentation matching the expert categories in Decree 393/2026/ND-CP Article 4.3: a university degree or equivalent and at least 2 years' relevant experience (Article 4.3(a)), or at least 5 years' relevant experience (Article 4.3(e))
 - Health certificate (from a recognised medical facility)
 - Criminal record check (apostilled, typically from your home country)
 - 2 recent passport photos
@@ -1987,13 +1984,13 @@ Corporate package quality has declined over the years as Vietnam matures as a ma
 
 ### Processing Time
 
-Standard processing: **15-20 working days** from complete application submission.
+Under Decree 393/2026/ND-CP, in force from 5 December 2026, your employer files the application at least 10 working days and no more than 60 days before your expected start date (Article 23.1). The authority then has **10 working days** from a complete dossier to issue the permit. If it refuses, it must reply in writing within 3 working days (Article 23.3). An exemption certificate takes **5 working days** from a complete dossier (Article 10.3).
 
-New 2025 regulation: authorities are now required to process work permit applications within **10 working days** for certain skilled professional categories.
+The official government fee for a work permit is VND 600,000 for an application filed in person or by post, and VND 0 for one filed online.
 
 ### Duration and Renewal
 
-Work permits are issued for up to **2 years** and are renewable. Renewal requires updated documentation and typically takes 15-20 working days as well.
+Work permits are issued for up to **2 years** and are renewable. Your employer files the renewal at least 10 working days and no more than 90 days before the permit expires (Article 29.1). Renewal requires updated documentation, and the authority has **5 working days** from a complete dossier to renew the permit (Article 29.3).
 
 ---
 
@@ -3714,74 +3711,74 @@ No. Vietnam has a separate Permanent Residency (PR / Thuong Tru) status requirin
 
   'teaching-english-vietnam': {
     slug: 'teaching-english-vietnam',
-    title: 'Teaching English in Vietnam: The Complete Guide for 2026',
-    metaTitle: 'Teaching English in Vietnam 2026',
-    subtitle: 'Requirements for native and non-native speakers, UK citizens, work permits, salaries, and how to find jobs',
-    excerpt: "Vietnam is one of the most popular destinations in Asia for English teaching jobs - and for good reason. High demand, competitive salaries, and a low cost of living make it financially attractive. This guide covers all the requirements, including specific guidance for non-native English speakers and UK citizens.",
+    title: 'Teaching English in Vietnam: Work Permit and Legal Requirements',
+    metaTitle: 'Teaching English in Vietnam: Legal Guide',
+    subtitle: 'Degree, TEFL, background check and apostille rules for native and non-native speakers and UK citizens, plus the work permit and TRC process',
+    excerpt: 'The legal requirements to teach English in Vietnam: degree, TEFL, background checks, apostille, work permit and TRC, with non-native speaker and UK rules.',
     author: 'Vietnam Launchpad',
     date: '2026-02-01',
-    lastUpdated: '2026-04-01',
+    lastUpdated: '2026-12-03',
     readTime: '15 min read',
     category: 'Work & Business',
-    ctaTitle: 'Need a Work Permit to Teach in Vietnam?',
-    ctaBody: 'Vietnam Launchpad handles work permit applications for English teachers across Vietnam. We prepare your full document package, liaise with MOLISA, and manage the process. Most of our teacher work permit applications are approved first time.',
+    ctaTitle: 'Have a Teaching Job Offer in Vietnam?',
+    ctaBody: 'If a licensed school has offered you a role, we can prepare your document package and manage the work permit and TRC process. The dossier is filed at the provincial Public Administration Service Centre or on the National Public Service Portal (Decree 393/2026/ND-CP Article 23.1). We don\'t offer job placement or recruitment.',
     ctaLink: '/services/work-permit',
-    ctaLinkText: 'Apply for Your Work Permit',
+    ctaLinkText: 'Work Permit Service',
     ctaSecondaryLink: '/contact',
     ctaSecondaryText: 'Ask a Question',
     faqs: [
       { q: 'Can I teach English in Vietnam with a business visa?', a: 'No. A business visa (DN visa) permits business activities such as meetings and negotiations, but does not authorize employment. Teaching English requires a valid work permit regardless of visa type. Teaching on a business or tourist visa is illegal under Vietnamese law and can result in deportation, fines, and blacklisting for your employer.' },
       { q: 'Do I need my TEFL or TESOL certificate apostilled to teach in Vietnam?', a: 'No. Your TEFL or TESOL certificate does not need to be apostilled. The documents that require apostille are: (1) your university degree certificate, and (2) your criminal background check from your home country. Your TEFL certificate is submitted as a copy alongside these apostilled documents.' },
-      { q: 'Can I teach English in Vietnam without a degree?', a: 'No. Vietnamese law requires a minimum bachelor\'s degree in any subject to qualify for a teaching work permit. There is no legal pathway to teach English in Vietnam with only a TEFL certificate and no university degree. Some schools may accept you informally, but they cannot legally obtain a work permit for you.' },
-      { q: 'Is there an age limit to teach English in Vietnam?', a: 'There is no official upper age limit for teaching English in Vietnam. Teachers in their 50s, 60s, and beyond work successfully here. The legal requirements are the same at any age: a valid bachelor\'s degree, a 120+ hour TEFL/TESOL certificate, a clean criminal background check, and a health certificate.' },
+      { q: 'Can I teach English in Vietnam without a degree?', a: 'Not without any degree. For language centres, Circular 21/2018/TT-BGDĐT Article 18 requires a college degree (cao đẳng) or higher plus a suitable teaching certificate. A bachelor\'s is not the legal minimum there, but a TEFL certificate on its own is not enough. Decree 393/2026/ND-CP, in force from 5 December 2026, sets the general expert categories: a university degree or equivalent plus at least 2 years\' relevant experience (Article 4.3(a)), or at least 5 years\' relevant experience (Article 4.3(e)). The experience category is not a teaching workaround, because an expert who teaches at an education institution must also meet the education sector standards (Article 4.3(đ)). International schools and universities may set higher requirements on top.' },
+      { q: 'Is there an age limit to teach English in Vietnam?', a: 'There is no official upper age limit for teaching English in Vietnam. Teachers in their 50s, 60s and beyond work successfully here. The legal requirements are the same at any age: for language centres, a college degree or higher and a suitable teaching certificate such as a TEFL or TESOL (Circular 21/2018 Article 18), a criminal record certificate issued no more than 6 months before your work permit is filed (Decree 393/2026 Article 19.4), and a health certificate.' },
       { q: 'Can I teach English part-time or in the evenings in Vietnam?', a: 'Yes. Many teachers work evening and weekend hours at language centers while employed elsewhere during the day. However, your work permit specifies your employer. If you want to teach for multiple schools, each additional employer may require a separate work permit or an amendment. Discuss this with your employer before signing contracts.' },
       { q: 'Do I need a TRC to teach English in Vietnam?', a: 'You do not need a TRC before starting. You need a work permit first, and once you have your work permit you can then apply for a TRC (Temporary Residence Card) for a 2-year stay. Most teachers start on a 90-day business visa while their work permit is processed, then upgrade to a TRC.' },
-      { q: 'Can a Canadian ECE (Early Childhood Educator) teach English in Vietnam?', a: 'A Canadian ECE diploma may qualify as your degree requirement if it is a bachelor-level qualification from an accredited institution. You will still need a 120+ hour TEFL/TESOL certificate alongside it. Contact your specific employer or a work permit specialist to confirm your qualification is accepted before relocating.' },
+      { q: 'Can a Canadian ECE (Early Childhood Educator) teach English in Vietnam?', a: 'If your ECE diploma is a college level qualification from an accredited institution, it may meet the Circular 21/2018 Article 18 standard for language centre teachers, which is a college degree or higher. You will still need a suitable teaching certificate, such as a TEFL or TESOL, alongside it. International schools and kindergartens may set higher requirements, so confirm with your employer or a work permit specialist that your qualification is accepted before relocating.' },
       { q: 'Do I need my diploma apostilled to teach English in Vietnam?', a: 'Yes. Your university degree certificate must be apostilled (officially legalized by your home country\'s competent authority). For UK teachers this means FCDO apostille. For US teachers, the Secretary of State for your state. Your TEFL certificate does NOT need apostille.' },
-      { q: 'How strict are background checks to teach English in Vietnam?', a: 'Background checks are taken seriously. You need a police clearance certificate from every country you have lived in for 6+ months in the past 5 years. The check must be issued within 6 months of your work permit application and apostilled. Any criminal record will be assessed case-by-case - minor offenses may not disqualify you, but serious offenses typically will.' },
+      { q: 'How strict are background checks to teach English in Vietnam?', a: 'Background checks are taken seriously. Decree 393/2026/ND-CP Article 19.4 requires a criminal record certificate, or an equivalent official confirmation, issued no more than 6 months before your work permit is filed. Foreign certificates typically need to be apostilled or legalised. Decree 393 does not set a look-back period for other countries you have lived in, but some employers or authorities may ask for checks from those countries in practice. Any criminal record will be assessed case by case: minor offences may not disqualify you, but serious offences typically will.' },
       { q: 'Can I use a TESOL from Canada or a TSL to teach in Vietnam?', a: 'Yes, Canadian TESOL certificates from accredited institutions are accepted in Vietnam as the required TEFL/TESOL equivalent. The key requirements are: 120+ contact hours of training and a practicum or observed teaching component. Online-only certificates with no practicum may not meet Vietnamese government standards for work permit applications.' },
     ],
-    content: `## Why Vietnam for English Teaching?
+    content: `> **About this guide:** This guide explains the legal right to work as an English teacher in Vietnam. It does not list jobs or schools. We don't offer job placement or recruitment. If you already have a job offer, we can help with the work permit, TRC and visa paperwork.
 
-Vietnam has one of the highest demands for English language education in Southeast Asia. English proficiency is seen as a critical career skill and parents invest heavily in their children's English education. This creates a large, well-funded market for qualified teachers.
+## The Legal Side of Teaching English
 
-**The financial case:**
-- Average salary: $1,500-2,500/month for qualified teachers
-- Cost of living: $800-1,500/month for a comfortable lifestyle
-- Net monthly savings: $500-1,500+/month is achievable
+This guide covers the legal side of teaching English in Vietnam: who can qualify, which documents you need, and how the employer-sponsored work permit and TRC process works. Enforcement has become progressively stricter since 2018, so the details matter.
+
+**Pay and tax context:**
+- Average salary: $1,500 to $2,500/month for qualified teachers
 - Tax rate for non-resident foreign teachers: flat 20% on income; as a tax resident (183+ days/year) you pay progressive rates which can be lower
 
-For context: a teacher earning $2,000/month in Vietnam has a purchasing power equivalent to roughly $4,000-5,000 in the UK or US when local costs are considered.
+To check take-home pay on an offer you already have, use our [salary calculator](/tools/salary-calculator).
 
 ---
 
-## Types of English Teaching Jobs in Vietnam
+## Types of Employers That Sponsor English Teachers
 
-Understanding the job market helps you target your applications and negotiate effectively.
+Your work permit is tied to one employer, and the type of employer affects the qualifications it will ask for when it sponsors you. The categories below are background for checking an offer, not a list of openings.
 
 ### International Schools
 
-**Best paying, highest requirements.** Teach full curricula to international students. Pay: $2,500-5,000+/month. Require full teaching qualifications (PGCE/QTS or equivalent), often a degree in your subject, and experience.
+**Highest requirements.** Teach full curricula to international students. Pay: $2,500 to $5,000+/month. Require full teaching qualifications (PGCE/QTS or equivalent), often a degree in your subject, and experience.
 
-### Language Centers (English Centers)
+### Language Centres (English Centres)
 
-**The most common employer category.** Major chains: ILA, Wall Street English, Apollo, Apax, Language Link, YOLA, VUS. Hundreds of independent centers also operate across the country.
+**The most common employer category.** This includes large national chains and hundreds of independent centres across the country. Only licensed schools can sponsor a work permit, so check that the centre holds a valid business registration and education licence before you sign.
 
-Pay: $1,200-2,500/month. Requirements vary but generally require TEFL/CELTA and a degree.
+Pay: $1,200 to $2,500/month. Requirements vary but generally include TEFL/CELTA and a degree.
 
-### Private/Tutoring
+### Private Tutoring
 
-Many teachers supplement or replace center work with private students. Pay: $15-40/hour. No overhead - but no guaranteed hours either.
+Private tutoring has no sponsoring employer behind it, and your work permit names your employer. Check how any private teaching fits with your permit before you take it on. Pay: $15 to $40/hour.
 
 ### Universities
 
-**Stable, good work-life balance.** University positions offer regular hours, holidays that align with the academic calendar, and a professional environment.
+**Regular hours and an academic calendar.** University positions offer regular hours, holidays that align with the academic calendar, and a professional environment.
 
-Pay: $1,200-2,000/month. Typically require a master's degree or significant experience.
+Pay: $1,200 to $2,000/month. Typically require a master's degree or significant experience.
 
 ### International Kindergartens and Primary Schools
 
-Strong demand for native or near-native English teachers for young learners. Pay: $1,500-2,500/month. Requirements often include child-safeguarding certification.
+These schools teach young learners and often look for native or near-native English teachers. Pay: $1,500 to $2,500/month. Requirements often include child-safeguarding certification.
 
 ---
 
@@ -3793,10 +3790,10 @@ Vietnamese law requires all foreign English teachers to meet a set of legal requ
 
 | Requirement | Detail |
 |---|---|
-| **Degree** | Bachelor's degree minimum in any subject |
-| **TEFL/TESOL/CELTA** | Minimum 120 hours; CELTA is most recognised |
+| **Degree** | College degree (cao đẳng) or higher in any subject for language centre teachers (Circular 21/2018 Article 18). International schools and universities may require more |
+| **TEFL/TESOL/CELTA** | A suitable teaching certificate (Circular 21/2018 Article 18). Most employers ask for at least 120 hours; CELTA is widely recognised |
 | **Health certificate** | From a licensed hospital; must confirm fitness to work |
-| **Criminal background check** | From your home country AND any country lived in for 6+ months in the past 3 years |
+| **Criminal background check** | Criminal record certificate issued no more than 6 months before your work permit is filed (Decree 393/2026 Article 19.4) |
 | **Document apostille** | Degree and criminal check must be apostilled |
 
 All documents from abroad must be apostilled (for countries in the Hague Convention) or notarized through the Vietnamese embassy (for non-Hague countries). Documents in languages other than Vietnamese must be translated by a licensed translation service and notarized.
@@ -3807,40 +3804,31 @@ All documents from abroad must be apostilled (for countries in the Hague Convent
 
 This is one of the most frequently asked questions: **can non-native English speakers teach English in Vietnam?**
 
-**Yes - but with additional requirements.**
+**Yes.** Circular 21/2018/TT-BGDĐT, the Ministry of Education and Training rule for foreign teachers at foreign language centres, sets two standards.
 
-Vietnamese immigration law defines "native English speaking countries" as: USA, UK, Canada, Australia, New Zealand, Ireland, and South Africa.
+**Native-speaker teachers (Article 18.5):** a college degree or higher and a suitable foreign language teaching certificate.
 
-If you are not a citizen of one of these seven countries, you are classified as a non-native English speaker under Vietnamese law and must provide **additional documentation** to prove English language proficiency:
+**Other foreign teachers (Article 18.6):** one of these three combinations:
 
-### Non-Native Speaker Requirements (2026)
+1. A college degree or higher in foreign language teaching
+2. A college degree or higher in a foreign language, plus a teaching certificate
+3. A college degree or higher in any field, plus language proficiency at level 5 or equivalent on Vietnam's 6-level foreign language framework, plus a teaching certificate
 
-In addition to the standard requirements above, non-native English speakers must provide **one of the following**:
+Circular 21 does not list countries, and there is no official list of native English speaking countries in Vietnamese law. Ask your employer which standard it will apply to you, and which documents it needs, before you start preparing them.
 
-1. **Degree taught entirely in English** from a recognized institution - with a letter from the institution confirming the language of instruction was English throughout
-2. **IELTS 7.5+ or TOEFL 102+** (or equivalent recognized English proficiency test)
-3. **Teaching qualification** (such as CELTA or a nationally-recognized teaching certificate) **from a native English speaking country**
-
-**Practical note:** Option 1 (English-medium degree with supporting letter) is the most commonly used route for non-native speakers. If you studied in English in any country - including non-native countries like Germany, the Netherlands, Singapore, or India - a supporting letter from your university confirming English-medium instruction can satisfy this requirement.
-
-**Country-specific examples:**
-
-- **Indian, Pakistani, Singaporean citizens:** English is widely used as academic medium. Obtain a letter from your university confirming English-medium instruction. This is typically the simplest route.
-- **European citizens (German, Dutch, Swedish, French, etc.):** If your degree was taught in English (common for master's programs and many bachelor's programs across Europe), obtain the university letter. Alternatively, IELTS 7.5+ works.
-- **Filipino citizens:** Despite widespread English use, Philippines is not on the "native speaker" list. However, the university letter route is often straightforward.
-- **South Korean, Japanese, Chinese citizens:** If degree was in your home country in your native language, you will need IELTS 7.5+ or a CELTA from a native-speaker country.
+**Practical note:** If you are using the third combination, check with your employer which proof of level 5 or equivalent it will accept before you book a test.
 
 ---
 
 ## Requirements for UK Citizens Teaching in Vietnam
 
-UK citizens are classified as **native English speakers** and do not face the additional language proficiency requirements.
+UK teachers who teach as native speakers fall under Circular 21/2018 Article 18.5: a college degree or higher and a suitable teaching certificate. Circular 21 does not list countries, so confirm with your employer which standard it applies. The table below covers the UK documents involved.
 
 ### What UK Teachers Need
 
 | Document | Notes |
 |---|---|
-| UK degree (any subject) | Bachelor's minimum |
+| UK degree (any subject) | College level or higher for language centres (Circular 21/2018 Article 18). International schools and universities may require more |
 | TEFL/CELTA (120+ hours) | CELTA strongly preferred for better employers |
 | DBS Enhanced Certificate | Disclosure and Barring Service check - the standard UK criminal background check for teaching |
 | Health certificate | Obtained in Vietnam from a designated hospital; ~$50-100 |
@@ -3851,7 +3839,7 @@ UK citizens are classified as **native English speakers** and do not face the ad
 
 **Applying from Vietnam:** You can apply for the FCDO apostille online from Vietnam and have documents emailed or posted to a trusted contact in the UK to handle the original. Plan at least 2-3 weeks for the full document preparation process if doing it remotely.
 
-**DBS note:** Standard DBS checks are not acceptable for Vietnamese work permit purposes - you need an **Enhanced DBS** certificate. If you do not have a current one (less than 3-6 months old is preferred), apply before leaving the UK.
+**DBS note:** Employers generally ask for an **Enhanced DBS** certificate rather than a standard DBS check. Decree 393/2026 Article 19.4 requires the certificate to be issued no more than 6 months before your work permit is filed, so time your DBS application with your filing date in mind.
 
 ---
 
@@ -3859,9 +3847,11 @@ UK citizens are classified as **native English speakers** and do not face the ad
 
 To teach legally in Vietnam, you must have a valid work permit issued by MOLISA (Ministry of Labor). Teaching on a tourist visa or e-visa is illegal and schools can be fined heavily for employing teachers without work permits.
 
-### Step 1: Find a Licensed Employer
+### Step 1: Have a Job Offer From a Licensed Employer
 
-The work permit application is sponsored by your employer. Only schools with a valid business registration and education license can legally employ foreign teachers. Verify your employer's status before signing any contract.
+A work permit is sponsored by your employer, so you need a job offer from a licensed employer before a permit application can be filed. You cannot apply for one on your own. Only schools with a valid business registration and education licence can legally employ foreign teachers. Verify your employer's status before signing any contract.
+
+**Red flags:** a school that asks you to start teaching before your work permit is approved, or that cannot show its business registration and education licence.
 
 ### Step 2: Document Preparation
 
@@ -3869,13 +3859,13 @@ Prepare and apostille all required documents (list above). This is typically don
 
 ### Step 3: Work Permit Application
 
-Your employer (or an agent on your behalf) submits the work permit application to MOLISA. Processing: **5-10 business days** in most cases.
+Your employer (or an agent on your behalf) submits the work permit application at least 10 working days and no more than 60 days before your expected start date (Decree 393/2026 Article 23.1). The authority has **10 working days** from a complete dossier to issue the permit. If it refuses, it must reply in writing within 3 working days (Article 23.3). The official government fee is VND 600,000 for an application filed in person or by post, and VND 0 for one filed online.
 
 ### Step 4: TRC Application
 
-Once your work permit is approved, apply for a Temporary Residence Card (TRC). This gives you multi-year residency status without visa runs.
+Once your work permit is approved, apply for a Temporary Residence Card (TRC). This gives you multi-year residency status without visa runs. The official processing time is **5 working days**, and the official government fee for a card valid for up to 2 years is USD 145. Longer cards have higher official fees.
 
-**Full timeline:** 3-6 weeks from starting document preparation to having your work permit and TRC.
+**Full timeline:** Document preparation comes first, and how long it takes varies by country. Decree 393 does not set a time for apostille or legalisation. Once a complete dossier is filed, the official times are 10 working days for the work permit and 5 working days for the TRC.
 
 ---
 
@@ -3904,35 +3894,21 @@ This comes up constantly in the teacher community:
 
 **CELTA (Certificate in English Language Teaching to Adults):** Issued by Cambridge Assessment English. The industry gold standard. Involves assessed teaching practice with real students. Takes 4 weeks full-time or 3 months part-time. Cost: $1,500-2,500 depending on location.
 
-**For Vietnam specifically:** Any 120-hour TEFL meets the legal minimum. However, CELTA holders consistently get better job offers, higher starting salaries, and access to more reputable employers. If you are serious about teaching in Vietnam long-term, CELTA is worth the investment.
+**For Vietnam specifically:** Circular 21/2018 Article 18 asks language centre teachers for a suitable teaching certificate, and a 120-hour TEFL is the baseline most employers work to. Some licensed employers ask for more when they sponsor a teacher, and CELTA is the most widely recognised certificate. Check what your employer requires before you pay for a course.
 
 ---
 
-## Where to Find English Teaching Jobs in Vietnam
+## HCMC vs Hanoi vs Da Nang for Teachers
 
-### Job Boards and Communities
-- **VietnamTeachingJobs.com** - the largest dedicated English teaching job board
-- **Facebook groups:** "Teaching English in Vietnam" (90,000+ members), "English Teaching Jobs in Ho Chi Minh City," "Teach in Vietnam Hanoi"
-- **Dave's ESL Cafe** - still active for international teaching jobs
-- **LinkedIn** - for international school positions
+The legal requirements in this guide are the same wherever you teach. The differences between cities are about pay, cost of living and lifestyle.
 
-### Applying Directly
-Many of the largest language center chains (ILA, Apollo, Wall Street English) have careers pages and recruit directly. For international schools, check each school's website individually.
+**HCMC:** The highest salaries and the largest choice of employers.
 
-### Recruitment Agencies
-International school recruitment agencies (Search Associates, TIE Online, Schrole) can connect qualified teachers with international school positions before arriving in Vietnam.
+**Hanoi:** Good salaries and more universities. Smaller city feel than HCMC.
 
----
+**Da Nang:** Lower absolute salaries but a significantly lower cost of living.
 
-## HCMC vs Hanoi vs Da Nang for Teaching
-
-**HCMC:** Highest volume of jobs, highest salaries, largest choice of employers. Best for teachers wanting the widest options.
-
-**Hanoi:** Strong market, good salaries, more universities. Smaller city feel than HCMC.
-
-**Da Nang:** Growing market, strong demand relative to supply. Lower absolute salaries but significantly lower cost of living - net savings can be competitive.
-
-**Smaller cities (Can Tho, Hue, Vung Tau, Nha Trang):** Fewer jobs but also fewer competing teachers. Some teachers specifically prefer smaller cities for the lifestyle and community feel.
+**Smaller cities (Can Tho, Hue, Vung Tau, Nha Trang):** Smaller teaching markets. Some teachers prefer smaller cities for the lifestyle and community feel.
 
 ---
 

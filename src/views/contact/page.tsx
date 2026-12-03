@@ -6,6 +6,7 @@ import Chip from '@/components/ui/Chip';
 import Container from '@/components/ui/Container';
 import IntlPhoneInput from '@/components/forms/IntlPhoneInput';
 import { trackEvent } from '@/lib/analytics';
+import { ENQUIRY_TYPES } from '@/lib/enquiry-type';
 import { PHONE_DISPLAY, PHONE_TEL, PHONE_WHATSAPP } from '@/lib/site';
 
 const companyTypes = [
@@ -31,6 +32,7 @@ const investmentSizes = [
 
 export default function ContactPage() {
   const [formData, setFormData] = useState({
+    enquiryType: '',
     name: '',
     email: '',
     phone: '',
@@ -69,7 +71,7 @@ export default function ContactPage() {
 
       setSubmitStatus('success');
       const leadService = formData.service;
-      setFormData({ name: '', email: '', phone: '', company: '', companyType: '', investmentSize: '', service: '', timeline: '', situation: '' });
+      setFormData({ enquiryType: '', name: '', email: '', phone: '', company: '', companyType: '', investmentSize: '', service: '', timeline: '', situation: '' });
 
       trackEvent('generate_lead', { form_id: 'contact', service: leadService, event_category: 'engagement', event_label: leadService });
     } catch (err) {
@@ -135,6 +137,26 @@ export default function ContactPage() {
                     </p>
 
                     <form onSubmit={handleSubmit} data-track-form="contact" className="space-y-5">
+                      {/* Enquiry qualifier */}
+                      <div>
+                        <label htmlFor="contact-enquiry-type" className="block text-xs font-semibold text-stone-500 uppercase tracking-wider mb-2">What best describes your enquiry? *</label>
+                        <select
+                          id="contact-enquiry-type"
+                          name="enquiryType"
+                          required
+                          aria-describedby="contact-enquiry-type-help"
+                          value={formData.enquiryType}
+                          onChange={handleChange}
+                          className={inputClass}
+                        >
+                          <option value="">Select one</option>
+                          {ENQUIRY_TYPES.map((t) => <option key={t.value} value={t.value}>{t.label}</option>)}
+                        </select>
+                        <p id="contact-enquiry-type-help" className="mt-2 text-stone-500 text-sm">
+                          We don&apos;t offer job placement or recruitment. If you are looking for work in Vietnam, we can&apos;t help with that. If you already have a job offer, we can help with the work permit, TRC and residency paperwork.
+                        </p>
+                      </div>
+
                       {/* Name + Email */}
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                         <div>

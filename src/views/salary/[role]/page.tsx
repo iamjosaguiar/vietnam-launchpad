@@ -372,6 +372,18 @@ export default function SalaryRolePage({ role }: { role: string }) {
                     </div>
                   ))}
                 </div>
+                {salaryRole.slug === 'english-teacher' && (
+                  <p className="mt-8 text-sm text-gray-600">
+                    Need the legal requirements to teach English in Vietnam? Our{' '}
+                    <Link
+                      href="/guides/teaching-english-vietnam"
+                      className="text-primary-600 hover:text-primary-700 font-medium"
+                    >
+                      Teaching English in Vietnam guide
+                    </Link>{' '}
+                    covers the qualifications, documents and work permit steps.
+                  </p>
+                )}
               </div>
             </div>
           </section>
@@ -380,18 +392,19 @@ export default function SalaryRolePage({ role }: { role: string }) {
           <section className="py-20 bg-white border-t border-gray-100">
             <div className="container mx-auto px-4 md:px-8 text-center">
               <h2 className="text-3xl font-display font-bold text-gray-900 mb-4">
-                Need a work permit for this role?
+                Already have a job offer for this role?
               </h2>
               <p className="text-gray-500 text-lg mb-8 max-w-xl mx-auto">
-                Our team handles the full work permit application - from document preparation
-                to submission and follow-up with Vietnamese authorities.
+                If you already have a job offer, our team can handle the full work permit
+                application, from document preparation to submission and follow-up with
+                Vietnamese authorities.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Link
                   href="/services/work-permit"
                   className="btn-primary inline-flex items-center justify-center gap-2 text-white px-8 py-4 rounded-full font-semibold"
                 >
-                  Work Permit Services
+                  Work Permit for Your Job Offer
                   <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
                   </svg>
@@ -403,6 +416,9 @@ export default function SalaryRolePage({ role }: { role: string }) {
                   Book a Free Consultation
                 </Link>
               </div>
+              <p className="mt-6 text-sm text-gray-500">
+                We don&apos;t offer job placement or recruitment.
+              </p>
               <div className="mt-8">
                 <Link
                   href="/salary"
