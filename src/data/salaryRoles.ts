@@ -54,7 +54,7 @@ export const SALARY_ROLES: SalaryRole[] = [
       },
       {
         q: 'Is there demand for software engineer jobs in Vietnam?',
-        a: "Vietnam's tech sector is growing rapidly. There is strong demand for experienced backend, frontend, and full-stack developers, particularly those with skills in Java, Python, Node.js, React, and mobile development. HCMC and Hanoi have the deepest job markets.",
+        a: "Vietnam's tech sector has been growing, and employers hiring experienced backend, frontend, full-stack and mobile developers often look for Java, Python, Node.js and React skills. HCMC and Hanoi have the deepest markets for these roles. This page is for comparing an offer you already have. We don't offer job placement or recruitment. If you already have a job offer, we can help with the work permit and TRC.",
       },
       {
         q: 'What do software engineers earn in USD in Vietnam?',
@@ -85,7 +85,7 @@ export const SALARY_ROLES: SalaryRole[] = [
       },
       {
         q: 'Is there demand for English teaching jobs in Vietnam?',
-        a: "Demand for qualified English teachers remains very high in Vietnam. The middle class is rapidly expanding and English education is a top priority for Vietnamese families. However, competition has increased - teachers with CELTA, Delta, or international school experience earn significantly more.",
+        a: "English education is a priority for many Vietnamese families, and qualified teachers are sought after. Competition has increased, and teachers with CELTA, Delta or international school experience tend to earn more. Teaching legally also requires a work permit sponsored by a licensed employer. This page is for comparing an offer you already have. We don't offer job placement or recruitment. If you already have a job offer, we can help with the work permit and TRC.",
       },
       {
         q: 'What do English teachers earn in USD in Vietnam?',
@@ -116,7 +116,7 @@ export const SALARY_ROLES: SalaryRole[] = [
       },
       {
         q: 'Is there demand for marketing manager jobs in Vietnam?',
-        a: "Vietnam's rapidly growing consumer market and digital economy create strong demand for experienced marketing managers. FMCG, e-commerce (Shopee, Lazada, Tiki), and hospitality are the most active sectors. Digital marketing skills - especially performance marketing and social media - are particularly valued.",
+        a: "Vietnam's growing consumer market and digital economy support roles for experienced marketing managers. FMCG, e-commerce (Shopee, Lazada, Tiki) and hospitality are the most active sectors, and digital marketing skills, especially performance marketing and social media, are particularly valued. This page is for comparing an offer you already have. We don't offer job placement or recruitment. If you already have a job offer, we can help with the work permit and TRC.",
       },
       {
         q: 'What do marketing managers earn in USD in Vietnam?',
@@ -147,7 +147,7 @@ export const SALARY_ROLES: SalaryRole[] = [
       },
       {
         q: 'Is there demand for accountant and finance manager jobs in Vietnam?',
-        a: "There is strong demand for qualified accountants in Vietnam, particularly those with ACCA, CPA, or Big 4 experience. Vietnam's regulatory environment is complex - familiarity with VAS (Vietnamese Accounting Standards), CIT, and VAT compliance is highly valued.",
+        a: "Qualified accountants are sought after in Vietnam, particularly those with ACCA, CPA or Big 4 experience. Vietnam's regulatory environment is complex, so familiarity with VAS (Vietnamese Accounting Standards), CIT and VAT compliance is highly valued. This page is for comparing an offer you already have. We don't offer job placement or recruitment. If you already have a job offer, we can help with the work permit and TRC.",
       },
       {
         q: 'What do accountants earn in USD in Vietnam?',
@@ -178,7 +178,7 @@ export const SALARY_ROLES: SalaryRole[] = [
       },
       {
         q: 'Is there demand for operations manager jobs in Vietnam?',
-        a: "Vietnam's manufacturing sector is booming as companies diversify supply chains away from China. There is strong demand for experienced operations managers in electronics, automotive parts, textiles, and food processing. Industrial zones in Binh Duong, Long An, Dong Nai, and Hai Phong are the primary markets.",
+        a: "Vietnam's manufacturing sector has grown as companies diversify supply chains away from China. Experienced operations managers are sought in electronics, automotive parts, textiles and food processing, and industrial zones in Binh Duong, Long An, Dong Nai and Hai Phong are the primary markets. This page is for comparing an offer you already have. We don't offer job placement or recruitment. If you already have a job offer, we can help with the work permit and TRC.",
       },
       {
         q: 'What do operations managers earn in USD in Vietnam?',
@@ -209,7 +209,7 @@ export const SALARY_ROLES: SalaryRole[] = [
       },
       {
         q: 'Is there demand for data analyst jobs in Vietnam?',
-        a: "Demand for data professionals is growing rapidly in Vietnam, especially in fintech (MoMo, VNPay, Timo), e-commerce (Shopee, Lazada, Tiki), and tech multinationals. Python, SQL, and machine learning skills are particularly sought after.",
+        a: "Data roles in Vietnam have been growing, especially in fintech (MoMo, VNPay, Timo), e-commerce (Shopee, Lazada, Tiki) and tech multinationals. Python, SQL and machine learning skills are particularly sought after. This page is for comparing an offer you already have. We don't offer job placement or recruitment. If you already have a job offer, we can help with the work permit and TRC.",
       },
       {
         q: 'What do data analysts earn in USD in Vietnam?',
@@ -240,7 +240,7 @@ export const SALARY_ROLES: SalaryRole[] = [
       },
       {
         q: 'Is there demand for project manager jobs in Vietnam?',
-        a: "Project management roles are active across IT outsourcing (Vietnam is a major destination), construction and infrastructure development, and manufacturing. HCMC is the primary market for IT PM roles; Hanoi has more government and infrastructure project work.",
+        a: "Project management roles are active across IT outsourcing, construction and infrastructure development, and manufacturing. HCMC is the primary market for IT PM roles, while Hanoi has more government and infrastructure project work. This page is for comparing an offer you already have. We don't offer job placement or recruitment. If you already have a job offer, we can help with the work permit and TRC.",
       },
       {
         q: 'What do project managers earn in USD in Vietnam?',
@@ -271,7 +271,7 @@ export const SALARY_ROLES: SalaryRole[] = [
       },
       {
         q: 'Is there demand for hospitality manager jobs in Vietnam?',
-        a: "Vietnam's tourism sector has recovered strongly post-COVID and continues to grow. There is consistent demand for experienced international hospitality managers at 4- and 5-star properties. Da Nang, Phu Quoc, and Nha Trang are growth markets alongside the established HCMC and Hanoi markets.",
+        a: "Vietnam's tourism sector has recovered since COVID. Experienced international hospitality managers are typically sought by four-star and five-star properties, in Da Nang, Phu Quoc and Nha Trang as well as the established HCMC and Hanoi markets. This page is for comparing an offer you already have. We don't offer job placement or recruitment. If you already have a job offer, we can help with the work permit and TRC.",
       },
       {
         q: 'What do hotel managers earn in USD in Vietnam?',
@@ -302,7 +302,7 @@ export const SALARY_ROLES: SalaryRole[] = [
       },
       {
         q: 'Is there demand for sales manager jobs in Vietnam?',
-        a: "Vietnam's growing economy creates consistent demand for sales managers, particularly in FMCG, B2B technology, medical devices, industrial equipment, and financial services. Companies expanding into Vietnam often need local sales managers with strong networks.",
+        a: "Sales manager roles in Vietnam are found particularly in FMCG, B2B technology, medical devices, industrial equipment and financial services. Companies expanding into Vietnam often need local sales managers with strong networks. This page is for comparing an offer you already have. We don't offer job placement or recruitment. If you already have a job offer, we can help with the work permit and TRC.",
       },
       {
         q: 'What do sales managers earn in USD in Vietnam?',
@@ -333,7 +333,7 @@ export const SALARY_ROLES: SalaryRole[] = [
       },
       {
         q: 'Is there demand for HR manager jobs in Vietnam?',
-        a: "Demand for experienced HR managers is strong at large manufacturing companies, multinationals, and in the growing HR consulting sector. Vietnam's Labor Code was significantly updated in 2021, creating demand for HR professionals who understand the current legal framework.",
+        a: "HR manager roles are found mainly at large manufacturing companies, multinationals and HR consulting firms. Vietnam's Labor Code was significantly updated in 2021, so HR professionals who understand the current legal framework are valued. This page is for comparing an offer you already have. We don't offer job placement or recruitment. If you already have a job offer, we can help with the work permit and TRC.",
       },
       {
         q: 'What do HR managers earn in USD in Vietnam?',
@@ -364,7 +364,7 @@ export const SALARY_ROLES: SalaryRole[] = [
       },
       {
         q: 'Is there demand for logistics and supply chain jobs in Vietnam?',
-        a: "Vietnam's role as a global manufacturing alternative to China has created booming demand for supply chain professionals. Industrial zones in Binh Duong, Long An, Dong Nai, and Hai Phong are the major employment hubs. E-commerce growth has also driven demand in last-mile logistics.",
+        a: "Vietnam's role as a global manufacturing alternative to China has increased the need for supply chain professionals. Industrial zones in Binh Duong, Long An, Dong Nai and Hai Phong are the major employment hubs, and e-commerce growth has added last-mile logistics roles. This page is for comparing an offer you already have. We don't offer job placement or recruitment. If you already have a job offer, we can help with the work permit and TRC.",
       },
       {
         q: 'What do supply chain managers earn in USD in Vietnam?',
@@ -395,7 +395,7 @@ export const SALARY_ROLES: SalaryRole[] = [
       },
       {
         q: 'Is there demand for graphic designer and UX designer jobs in Vietnam?',
-        a: "Vietnam has a vibrant digital agency and startup scene, particularly in HCMC. There is consistent demand for experienced UX/UI designers, brand designers, and motion designers. However, Vietnamese designers are highly skilled, so expats need strong portfolios to compete.",
+        a: "Vietnam has an active digital agency and startup scene, particularly in HCMC, with roles for experienced UX/UI, brand and motion designers. Vietnamese designers are highly skilled, so foreign designers work alongside a strong local talent pool. This page is for comparing an offer you already have. We don't offer job placement or recruitment. If you already have a job offer, we can help with the work permit and TRC.",
       },
       {
         q: 'What do graphic designers and UX designers earn in USD in Vietnam?',
