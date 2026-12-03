@@ -95,7 +95,8 @@ test('enquiryTypeLabel returns the option label', () => {
 });
 
 test('contact API rejects a missing enquiryType and sends no email', async () => {
-  const { enquiryType: _omit, ...body } = validBody;
+  const body = { ...validBody };
+  delete body.enquiryType;
   const res = await POST(contactRequest(body), env);
   assert.equal(res.status, 400);
   assert.equal((await res.json()).error, 'Select what best describes your enquiry.');
