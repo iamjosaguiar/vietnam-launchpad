@@ -1976,7 +1976,7 @@ Corporate package quality has declined over the years as Vietnam matures as a ma
 **For the employee:**
 - Passport (valid 12+ months remaining)
 - Degree certificate (apostilled and notarised)
-- Professional experience documentation (typically 3+ years in the field)
+- Professional experience documentation matching the expert categories in Decree 393/2026/ND-CP Article 4.3: a university degree or equivalent and at least 2 years' relevant experience (Article 4.3(a)), or at least 5 years' relevant experience (Article 4.3(e))
 - Health certificate (from a recognised medical facility)
 - Criminal record check (apostilled, typically from your home country)
 - 2 recent passport photos
@@ -3721,7 +3721,7 @@ No. Vietnam has a separate Permanent Residency (PR / Thuong Tru) status requirin
     readTime: '15 min read',
     category: 'Work & Business',
     ctaTitle: 'Have a Teaching Job Offer in Vietnam?',
-    ctaBody: 'If a licensed school has offered you a role, we can prepare your document package, liaise with MOLISA and manage the work permit and TRC process. We don\'t offer job placement or recruitment.',
+    ctaBody: 'If a licensed school has offered you a role, we can prepare your document package and manage the work permit and TRC process. The dossier is filed at the provincial Public Administration Service Centre or on the National Public Service Portal (Decree 393/2026/ND-CP Article 23.1). We don\'t offer job placement or recruitment.',
     ctaLink: '/services/work-permit',
     ctaLinkText: 'Work Permit Service',
     ctaSecondaryLink: '/contact',

@@ -811,7 +811,7 @@ To teach English legally in Vietnam, you need three essential documents:
 - **Teaching experience:** preferred but not always required for entry-level positions.
 
 ### What About Experience Instead of a Degree?
-Decree 393/2026/ND-CP, in force from 5 December 2026, lets experts qualify with a university degree or equivalent and at least 2 years' relevant experience (Article 4.3(a)), or with at least 5 years' relevant experience and no degree (Article 4.3(e)). This is a general expert category, not a teaching workaround. An expert who teaches at an education institution must also meet the education sector standards (Article 4.3(đ)), so language centre teachers still need the Circular 21 degree and teaching certificate.
+Decree 393/2026/ND-CP, in force from 5 December 2026, lets experts qualify with a university degree or equivalent and at least 2 years' relevant experience (Article 4.3(a)), or with at least 5 years' relevant experience (Article 4.3(e)). Article 4.3(e) does not require a degree. This is a general expert category, not a teaching workaround. An expert who teaches at an education institution must also meet the education sector standards (Article 4.3(đ)), so language centre teachers still need the Circular 21 degree and teaching certificate.
 
 ## Step-by-Step Process to Teach Legally
 
@@ -994,7 +994,7 @@ Already have an offer? [Contact us](/contact) for a free consultation about your
 ## Frequently Asked Questions
 
 **Q: Can I teach in Vietnam without a degree?**
-A: Not without any degree. Language centre teachers need a college degree (cao đẳng) or higher plus a suitable teaching certificate (Circular 21/2018/TT-BGDĐT Article 18). Decree 393/2026/ND-CP has a general expert category for people with at least 5 years' relevant experience and no degree (Article 4.3(e)), but it is not a teaching workaround: an expert who teaches at an education institution must also meet the education sector standards (Article 4.3(đ)). International schools and universities may require more.
+A: Not without any degree. Language centre teachers need a college degree (cao đẳng) or higher plus a suitable teaching certificate (Circular 21/2018/TT-BGDĐT Article 18). Decree 393/2026/ND-CP has a general expert category for people with at least 5 years' relevant experience (Article 4.3(e), which does not require a degree), but it is not a teaching workaround: an expert who teaches at an education institution must also meet the education sector standards (Article 4.3(đ)). International schools and universities may require more.
 
 **Q: Do I need to be a native English speaker?**
 A: No. Circular 21/2018/TT-BGDĐT sets two standards for foreign teachers at language centres. Native-speaker teachers need a college degree or higher and a suitable teaching certificate (Article 18.5). Other foreign teachers need one of three combinations: a college degree or higher in foreign language teaching; a college degree or higher in a foreign language plus a teaching certificate; or a college degree or higher in any field, plus language proficiency at level 5 or equivalent on Vietnam's 6-level foreign language framework, plus a teaching certificate (Article 18.6). Circular 21 does not list countries, so ask your employer which standard it will apply to you.
