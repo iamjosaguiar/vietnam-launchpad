@@ -8,6 +8,9 @@
 # Post that moved to the guides.
 /blog/vneid-vietnam-digital-id-foreigners /guides/vneid-vietnam-digital-id-foreigners 308
 
+# Post replaced by the teaching English guide.
+/blog/how-to-legally-teach-english-in-vietnam /guides/teaching-english-vietnam 301
+
 # URLs carry no locale: /en/about is /about.
 /en / 301
 /en/* /:splat 301

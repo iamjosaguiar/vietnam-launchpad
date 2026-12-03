@@ -13,6 +13,8 @@ export interface BlogPost {
   content: string;
   /** Visible FAQ section, repeated here for FAQPage structured data. */
   faqs?: { q: string; a: string }[];
+  /** Kept for reference only: no page, listing, sitemap or RSS entry. Its URL redirects in public/_redirects. */
+  unpublished?: boolean;
 }
 
 export const blogPosts: Record<string, BlogPost> = {
@@ -780,6 +782,7 @@ Don't risk fines, insurance issues, or legal complications. Get your driver's li
   },
   'how-to-legally-teach-english-in-vietnam': {
     slug: 'how-to-legally-teach-english-in-vietnam',
+    unpublished: true,
     title: 'How to Legally Teach English in Vietnam: Work Permit and TRC Steps',
     metaTitle: 'How to Legally Teach English in Vietnam',
     excerpt: 'How to teach English legally in Vietnam: the qualifications you need, the employer-sponsored work permit and TRC, and mistakes that risk your status.',
@@ -1841,15 +1844,16 @@ If you want a licensed professional to look at your case, see our [work permit s
 };
 
 export function getBlogPostBySlug(slug: string): BlogPost | null {
-  return blogPosts[slug] || null;
+  const post = blogPosts[slug];
+  return post && !post.unpublished ? post : null;
 }
 
 export function getAllBlogPosts(): BlogPost[] {
-  return Object.values(blogPosts).sort((a, b) =>
+  return Object.values(blogPosts).filter((post) => !post.unpublished).sort((a, b) =>
     new Date(b.date).getTime() - new Date(a.date).getTime()
   );
 }
 
 export function getAllBlogSlugs(): string[] {
-  return Object.keys(blogPosts);
+  return Object.keys(blogPosts).filter((slug) => !blogPosts[slug].unpublished);
 }

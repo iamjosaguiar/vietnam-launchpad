@@ -20,6 +20,15 @@ export function parseEnquiryType(value: unknown): EnquiryType | null {
   return match ? match.value : null;
 }
 
+/**
+ * Service to select after the visitor picks an enquiry type. Choosing
+ * job-offer-permit preselects Work Permits. Any other choice keeps the
+ * current service, so the visitor's own pick is never overridden.
+ */
+export function nextServiceForEnquiryType(enquiryType: string, currentService: string): string {
+  return enquiryType === 'job-offer-permit' ? 'work-permit' : currentService;
+}
+
 /** Human-readable label for an enquiry type, for the notification email. */
 export function enquiryTypeLabel(value: EnquiryType): string {
   return ENQUIRY_TYPES.find((option) => option.value === value)?.label ?? value;
