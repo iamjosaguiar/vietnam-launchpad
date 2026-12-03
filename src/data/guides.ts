@@ -3960,9 +3960,14 @@ The legal requirements in this guide are the same wherever you teach. The differ
     ctaSecondaryText: 'Learn About Marriage-Based TRC',
     faqs: [
       { q: 'Can I work in Vietnam with a marriage-based TRC?', a: 'Yes. Being married to a Vietnamese citizen and holding a marriage-based TRC qualifies you for a work permit exemption in Vietnam. You do not need a full work permit. Instead, you apply for a Work Permit Exemption Certificate through DOLISA, which is faster and simpler than a standard work permit application. This covers employment by Vietnamese companies as well as running your own business.' },
-      { q: 'Do I need a work permit if I have a marriage TRC in Vietnam?', a: 'No - marriage TRC holders qualify for a work permit exemption. Rather than a full work permit, you apply for a Work Permit Exemption Certificate, which confirms your legal right to work in Vietnam based on your spousal status. This is one of the key practical advantages of the marriage TRC route.' },
+      { q: 'Do I need a work permit if I have a marriage TRC in Vietnam?', a: 'No. Marriage TRC holders qualify for a work permit exemption. Rather than a full work permit, you apply for a Work Permit Exemption Certificate, which confirms your legal right to work in Vietnam based on your spousal status. This is one of the key practical advantages of the marriage TRC route.' },
       { q: 'How do I get a marriage TRC in Vietnam?', a: 'After completing your marriage registration at the Provincial Department of Justice or local People\'s Committee, you apply for a TRC at the immigration department using your Vietnamese Marriage Certificate as the basis. The TRC is valid for up to 3 years and is renewable. We handle the full process including document preparation and submission.' },
       { q: 'What is a Work Permit Exemption Certificate and how do I apply?', a: 'A Work Permit Exemption Certificate is a government document confirming you are legally exempt from needing a standard work permit. For marriage TRC holders, the exemption is based on your spousal relationship with a Vietnamese citizen. You apply through DOLISA (Department of Labour, Invalids and Social Affairs) with your marriage certificate, TRC, and passport. We manage the full application as part of our marriage TRC service.' },
+      { q: 'Can we marry at a resort or on the beach?', a: 'The legal registration must happen at the Department of Justice. You can have your ceremony anywhere you wish. Some resorts have officiant services that accompany the legal registration process.' },
+      { q: 'How long after registration can we apply for the TRC?', a: 'Immediately. The marriage certificate is the basis for the TRC application; file as soon as you have the certificate.' },
+      { q: 'Does the foreign spouse automatically get a TRC after marriage?', a: 'No. The TRC must be applied for separately. The marriage certificate enables the application but does not automatically grant residency.' },
+      { q: 'What if one partner cannot be present at the Department of Justice?', a: 'Both parties typically need to be present. For the submission in some provinces, a Power of Attorney may allow an agent to submit documents, but the interview (if required) usually requires both parties. Confirm with the specific office.' },
+      { q: 'Is a marriage abroad recognized in Vietnam?', a: 'A legal marriage from abroad can generally be used as evidence in Vietnam (for property, visa purposes, etc.) with appropriate apostille and translation. However, for the Vietnamese TRC based on marriage, Vietnamese immigration typically prefers a Vietnamese Marriage Registration Certificate. This may require registering the foreign marriage at the Department of Justice in Vietnam.' },
     ],
     content: `## Getting Married in Vietnam: Overview
 
@@ -4148,26 +4153,7 @@ Vietnamese traditional weddings typically involve a formal engagement ceremony (
 
 ## Same-Sex Marriage in Vietnam
 
-As of 2026, Vietnam does not legally recognize same-sex marriage. The National Assembly removed criminal penalties for same-sex ceremonies in 2015, but no legislation for legal recognition has passed. Same-sex partners cannot register a marriage at the Department of Justice.
-
----
-
-## Frequently Asked Questions
-
-**Can we marry at a resort or on the beach?**
-The legal registration must happen at the Department of Justice. You can have your ceremony anywhere you wish. Some resorts have officiant services that accompany the legal registration process.
-
-**How long after registration can we apply for the TRC?**
-Immediately. The marriage certificate is the basis for the TRC application; file as soon as you have the certificate.
-
-**Does the foreign spouse automatically get a TRC after marriage?**
-No - the TRC must be applied for separately. The marriage certificate enables the application but does not automatically grant residency.
-
-**What if one partner cannot be present at the Department of Justice?**
-Both parties typically need to be present. For the submission in some provinces, a Power of Attorney may allow an agent to submit documents, but the interview (if required) usually requires both parties. Confirm with the specific office.
-
-**Is a marriage abroad recognized in Vietnam?**
-A legal marriage from abroad can generally be used as evidence in Vietnam (for property, visa purposes, etc.) with appropriate apostille and translation. However, for the Vietnamese TRC based on marriage, Vietnamese immigration typically prefers a Vietnamese Marriage Registration Certificate. This may require registering the foreign marriage at the Department of Justice in Vietnam.`,
+As of 2026, Vietnam does not legally recognize same-sex marriage. The National Assembly removed criminal penalties for same-sex ceremonies in 2015, but no legislation for legal recognition has passed. Same-sex partners cannot register a marriage at the Department of Justice.`,
   },
 
   'driving-vietnam': {
