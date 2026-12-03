@@ -6,6 +6,8 @@
  */
 import AnalyticsEvents from '@/components/AnalyticsEvents';
 import Footer from '@/components/Footer';
+import { FollowOnGoogle } from '@/components/FollowOnGoogle';
+import { shouldShowPreferredSource } from '@/lib/preferred-source';
 import MobileStickyBar from '@/components/MobileStickyBar';
 import Navigation, { LOGO_SIZES, LOGO_SRCSET } from '@/components/Navigation';
 import Head from '@/components/astro/Head.astro';
@@ -67,7 +69,15 @@ const gaId = import.meta.env.PUBLIC_GA_ID;
     </a>
     <Navigation client:load pathname={pathname} />
     <slot />
-    <Footer />
+    {
+      shouldShowPreferredSource(pathname) ? (
+        <Footer>
+          <FollowOnGoogle client:visible variant="block" />
+        </Footer>
+      ) : (
+        <Footer />
+      )
+    }
     <MobileStickyBar client:load />
     <AnalyticsEvents client:load />
     <script>

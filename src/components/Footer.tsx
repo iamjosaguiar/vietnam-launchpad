@@ -48,8 +48,8 @@ function ColumnLinks({ column }: { column: FooterColumn }) {
   );
 }
 
-/** Static HTML: the "Back to top" button is wired up by a script in src/layouts/BaseLayout.astro. */
-export default function Footer() {
+/** Static HTML, with an optional island passed in as children: the "Back to top" button is wired up by a script in src/layouts/BaseLayout.astro. */
+export default function Footer({ children }: { children?: React.ReactNode }) {
   return (
     <footer data-track-location="footer" className="border-t border-hairline bg-sand pb-24 text-[0.95rem] text-muted nav:pb-0">
       <div className="mx-auto w-full max-w-site px-4 md:px-6">
@@ -83,6 +83,7 @@ export default function Footer() {
                 </a>
               </li>
             </ul>
+            {children && <div className="mt-4">{children}</div>}
           </div>
           <div className="rounded-card border border-hairline bg-white p-6">
             <h3 className="mb-2 font-display text-step-1 font-semibold text-ink">{footerCta.heading}</h3>
