@@ -3646,7 +3646,7 @@ Processing time varies by province and by current Immigration Department workloa
 
 | Fee Type | Amount |
 |---|---|
-| TRC issuance fee | VND 800,000 - 1,600,000 (~$32-65) depending on duration |
+| TRC issuance fee | VND 800,000 to 1,600,000 (~$32-65) depending on duration |
 | Document stamp fees | Minimal |
 
 ### Agent Fees (Vietnam Launchpad)
@@ -4089,7 +4089,7 @@ All foreign documents must be:
 
 | Item | Approximate Cost |
 |---|---|
-| Marriage registration fee (provincial) | VND 500,000 - 2,000,000 (~$20-80) |
+| Marriage registration fee (provincial) | VND 500,000 to 2,000,000 (~$20-80) |
 | Health certificate (per person) | ~$30-80 |
 | Document translation (per document) | $20-60 |
 | Notarization (per document) | $5-20 |
@@ -4506,7 +4506,7 @@ The court issues a **Divorce Decision (Quyết định ly hôn)**, not a "decree
 | **Total** | **6-12 weeks typical** |
 
 **Official court fees:**
-- Court filing fee: VND 300,000 - 500,000 (approximately $12-20)
+- Court filing fee: VND 300,000 to 500,000 (approximately $12-20)
 - Property-related fees: 0-0.5% of disputed property value (if any)
 
 **Professional fees** (if using a consultant or lawyer): $300-800 typically for a straightforward mutual divorce.
@@ -4582,7 +4582,7 @@ For **domestic violence grounds:** A report filed with the local ward police (Co
 | **Total (with appeal)** | **12-24+ months** |
 
 **Official court fees:**
-- Filing fee: VND 300,000 - 500,000
+- Filing fee: VND 300,000 to 500,000
 - Property dispute fees: 0-0.5% of disputed assets
 
 **Legal fees** (lawyer or consultant): $800-3,000+ depending on complexity and whether the case is appealed.
@@ -4635,7 +4635,7 @@ Vietnamese courts apply the **best interest of the child** standard. Factors con
 | Child's age | General approach |
 |---|---|
 | Under 36 months | Typically placed with the mother, unless the mother is unable to care for the child |
-| 36 months - 7 years | Court determines based on best interest; living situation and stability weighted heavily |
+| 36 months to 7 years | Court determines based on best interest; living situation and stability weighted heavily |
 | 7 years and above | Child's preference is actively considered |
 
 These are guidelines, not hard rules. Courts can and do deviate based on the specific circumstances.
@@ -5237,7 +5237,7 @@ After receiving your ERC, there are mandatory steps with strict deadlines.
 | Investment Registration Certificate (IRC) | No fee for domestic DPI; ~VND 3-15 million for economic zone projects |
 | Enterprise Registration Certificate (ERC) | ~VND 200,000 |
 | Company seal registration | ~VND 50,000-100,000 |
-| Sub-licenses (varies widely) | VND 500,000 - 5,000,000+ |
+| Sub-licenses (varies widely) | VND 500,000 to 5,000,000+ |
 
 Note: Professional service fees (legal/consultant) are separate and vary by provider and complexity.
 
