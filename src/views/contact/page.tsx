@@ -6,7 +6,7 @@ import Chip from '@/components/ui/Chip';
 import Container from '@/components/ui/Container';
 import IntlPhoneInput from '@/components/forms/IntlPhoneInput';
 import { trackEvent } from '@/lib/analytics';
-import { ENQUIRY_TYPES } from '@/lib/enquiry-type';
+import { ENQUIRY_TYPES, nextServiceForEnquiryType } from '@/lib/enquiry-type';
 import { PHONE_DISPLAY, PHONE_TEL, PHONE_WHATSAPP } from '@/lib/site';
 
 const companyTypes = [
@@ -146,7 +146,11 @@ export default function ContactPage() {
                           required
                           aria-describedby="contact-enquiry-type-help"
                           value={formData.enquiryType}
-                          onChange={handleChange}
+                          onChange={(e) => setFormData({
+                            ...formData,
+                            enquiryType: e.target.value,
+                            service: nextServiceForEnquiryType(e.target.value, formData.service),
+                          })}
                           className={inputClass}
                         >
                           <option value="">Select one</option>

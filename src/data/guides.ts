@@ -3737,6 +3737,7 @@ No. Vietnam has a separate Permanent Residency (PR / Thuong Tru) status requirin
       { q: 'Do I need my diploma apostilled to teach English in Vietnam?', a: 'Yes. Your university degree certificate must be apostilled (officially legalized by your home country\'s competent authority). For UK teachers this means FCDO apostille. For US teachers, the Secretary of State for your state. Your TEFL certificate does NOT need apostille.' },
       { q: 'How strict are background checks to teach English in Vietnam?', a: 'Background checks are taken seriously. Decree 393/2026/ND-CP Article 19.4 requires a criminal record certificate, or an equivalent official confirmation, issued no more than 6 months before your work permit is filed. Foreign certificates typically need to be apostilled or legalised. Decree 393 does not set a look-back period for other countries you have lived in, but some employers or authorities may ask for checks from those countries in practice. Any criminal record will be assessed case by case: minor offences may not disqualify you, but serious offences typically will.' },
       { q: 'Can I use a TESOL from Canada or a TSL to teach in Vietnam?', a: 'Yes, Canadian TESOL certificates from accredited institutions are accepted in Vietnam as the required TEFL/TESOL equivalent. The key requirements are: 120+ contact hours of training and a practicum or observed teaching component. Online-only certificates with no practicum may not meet Vietnamese government standards for work permit applications.' },
+      { q: 'Can my spouse work if I have a work permit?', a: 'Not on your work permit. Your spouse needs their own work permit, or an exemption under Decree 393/2026/ND-CP, to work legally in Vietnam. If you hold an LĐ2 visa or an LĐ2 temporary residence card, the category for foreigners working in Vietnam who must have a work permit, your spouse and children under 18 may be eligible for a TT visa (Law 47/2014/QH13, as amended, Article 8.18). A TT holder living in Vietnam may then be eligible for a TT temporary residence card valid for no more than 3 years (Articles 36 and 38.4). TT is a residence category, not permission to work.' },
     ],
     content: `> **About this guide:** This guide explains the legal right to work as an English teacher in Vietnam. It does not list jobs or schools. We don't offer job placement or recruitment. If you already have a job offer, we can help with the work permit, TRC and visa paperwork.
 
@@ -3845,7 +3846,7 @@ UK teachers who teach as native speakers fall under Circular 21/2018 Article 18.
 
 ## The Work Permit Process for English Teachers
 
-To teach legally in Vietnam, you must have a valid work permit issued by MOLISA (Ministry of Labor). Teaching on a tourist visa or e-visa is illegal and schools can be fined heavily for employing teachers without work permits.
+To teach legally in Vietnam, you must have a valid work permit. The dossier is filed at the provincial Public Administration Service Centre where you are expected to work, or on the National Public Service Portal (Decree 393/2026/ND-CP Article 23.1). Teaching on a tourist visa or e-visa is illegal and schools can be fined heavily for employing teachers without work permits.
 
 ### Step 1: Have a Job Offer From a Licensed Employer
 
@@ -3866,6 +3867,24 @@ Your employer (or an agent on your behalf) submits the work permit application a
 Once your work permit is approved, apply for a Temporary Residence Card (TRC). This gives you multi-year residency status without visa runs. The official processing time is **5 working days**, and the official government fee for a card valid for up to 2 years is USD 145. Longer cards have higher official fees.
 
 **Full timeline:** Document preparation comes first, and how long it takes varies by country. Decree 393 does not set a time for apostille or legalisation. Once a complete dossier is filed, the official times are 10 working days for the work permit and 5 working days for the TRC.
+
+## Work Permit Renewal
+
+A work permit is granted for the duration of one of the cases in Decree 393/2026/ND-CP Article 22, including the term of the labour contract expected to be signed, but for no more than 2 years. It can be renewed only once, for a maximum of 2 years (Article 30).
+
+**When to file:** Your employer files the renewal dossier at least 10 working days and no more than 90 days before your current permit expires (Article 29.1). Plan ahead so the window is not missed.
+
+**Where to file:** At the provincial Public Administration Service Centre where you are currently working, or online on the National Public Service Portal. Your employer can file in person, by post, through a hired service or by authorisation (Article 29.1).
+
+**Processing time:** The authority has **5 working days** from a complete dossier to consider the request and renew the permit. If it does not approve the demand or does not renew the permit, it must reply in writing and state the reason (Article 29.3).
+
+**After renewal:** Most language centre and school teachers work under a labour contract (Article 2.1(a)). In that case, you and your employer must sign a written labour contract under Vietnamese labour law before the date you are expected to continue working (Article 29.4).
+
+## Online Teaching and Your Legal Status
+
+Teaching online does not change the basic rule. If you live in Vietnam and teach Vietnamese students for a Vietnamese company, you need a work permit, the same as a classroom teacher.
+
+Living in Vietnam while teaching online only for a foreign employer based outside Vietnam is a grey area. Decree 393/2026/ND-CP regulates foreign workers working in Vietnam, so do not assume this work is exempt from a work permit. Get advice on your own situation before you rely on it.
 
 ---
 

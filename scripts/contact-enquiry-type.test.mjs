@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { register } from 'node:module';
 import { afterEach, beforeEach, test } from 'node:test';
-import { ENQUIRY_TYPES, enquiryTypeLabel, parseEnquiryType } from '../src/lib/enquiry-type.ts';
+import { ENQUIRY_TYPES, enquiryTypeLabel, nextServiceForEnquiryType, parseEnquiryType } from '../src/lib/enquiry-type.ts';
 
 // src/server/contact.ts imports through the "@/" alias. Map it to src/*.ts so
 // the real handler can run under node --test.
@@ -92,6 +92,27 @@ test('parseEnquiryType accepts only the allowed values', () => {
 
 test('enquiryTypeLabel returns the option label', () => {
   assert.equal(enquiryTypeLabel('visa-residency'), 'I need a visa, TRC or residency help');
+});
+
+test('choosing job-offer-permit preselects the work-permit service', () => {
+  assert.equal(nextServiceForEnquiryType('job-offer-permit', ''), 'work-permit');
+  assert.equal(nextServiceForEnquiryType('job-offer-permit', 'company-setup'), 'work-permit');
+});
+
+test('choosing any other enquiry type keeps the current service', () => {
+  for (const { value } of ENQUIRY_TYPES.filter((t) => t.value !== 'job-offer-permit')) {
+    assert.equal(nextServiceForEnquiryType(value, ''), '', value);
+    assert.equal(nextServiceForEnquiryType(value, 'work-permit'), 'work-permit', value);
+    assert.equal(nextServiceForEnquiryType(value, 'trc'), 'trc', value);
+  }
+  assert.equal(nextServiceForEnquiryType('', 'work-permit'), 'work-permit');
+});
+
+test('contact API accepts the preselected job-offer-permit and work-permit pair', async () => {
+  const service = nextServiceForEnquiryType('job-offer-permit', '');
+  const res = await POST(contactRequest({ ...validBody, enquiryType: 'job-offer-permit', service }), env);
+  assert.equal(res.status, 200);
+  assert.equal(sent.length, 2);
 });
 
 test('contact API rejects a missing enquiryType and sends no email', async () => {
