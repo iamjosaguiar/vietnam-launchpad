@@ -284,17 +284,17 @@ See our full [Vietnam Tax Guide for Expats](/guides/taxes).`,
 
   'taxes': {
     slug: 'taxes',
-    title: 'Vietnam Personal Income Tax 2026: Complete Guide for Expats',
-    metaTitle: 'Vietnam Personal Income Tax 2026',
+    title: 'Vietnam Personal Income Tax 2027: Complete Guide for Expats',
+    metaTitle: 'Vietnam Personal Income Tax 2027',
     subtitle: "The 183-day rule, progressive rates, the new PIT law, and what US and UK expats need to know",
-    excerpt: "Vietnam's biggest personal income tax reforms since 2012 took effect in January 2026. Here's what changed, what it means for expats, and how to stay compliant.",
+    excerpt: "Vietnam's biggest personal income tax reforms since 2012 now apply in full: five brackets, higher deductions, and finalisation deadlines expats need to know for 2027.",
     author: 'Vietnam Launchpad',
     date: '2026-01-15',
-    lastUpdated: '2026-04-01',
+    lastUpdated: '2026-12-17',
     readTime: '14 min read',
     category: 'Finance & Money',
     ctaTitle: 'Tax Questions About Vietnam?',
-    ctaBody: "Vietnam's 2026 PIT reforms have changed the rules for many expats. Our consultants can clarify your specific situation and help you stay compliant.",
+    ctaBody: "Vietnam's PIT reforms have changed the rules for many expats. Our consultants can clarify your specific situation and help you stay compliant.",
     ctaLink: '/contact',
     ctaLinkText: 'Book a Tax Consultation',
     ctaSecondaryLink: '/services/consultation',
@@ -303,7 +303,7 @@ See our full [Vietnam Tax Guide for Expats](/guides/taxes).`,
 
 Vietnam taxes its residents on worldwide income at progressive rates of 5% to 35%. Non-residents pay a flat 20% on Vietnam-sourced income only. The critical threshold is **183 days**: cross it in any calendar year and you become a tax resident.
 
-In January 2026, **Law No. 109/2025/QH15** brought Vietnam's most significant personal income tax reforms since 2012. If you have been relying on older guides, much of what they say is now outdated.
+**Law No. 109/2025/QH15** brought Vietnam's most significant personal income tax reforms since 2012. The law took effect on 1 July 2026, with the new salary and wage rules applying to the whole 2026 tax year, and the implementing rules are now settled: Decree 253/2026/ND-CP and Circular 87/2026/TT-BTC on dependants. If you have been relying on older guides, much of what they say is now outdated.
 
 ---
 
@@ -334,30 +334,29 @@ If you spend 183+ days:
 
 ---
 
-## 2026 Tax Rates for Residents
+## Tax Rates for Residents
 
-Vietnam uses a progressive bracket system applied to monthly employment income:
+Article 9 of Law 109/2025/QH15 replaced the old seven brackets with five, applied to monthly employment income after deductions:
 
-| Monthly Taxable Income (VND) | Approx. Monthly (USD) | Rate |
-|---|---|---|
-| Up to 5,000,000 | Up to $200 | 5% |
-| 5,000,001 - 10,000,000 | $200-400 | 10% |
-| 10,000,001 - 18,000,000 | $400-720 | 15% |
-| 18,000,001 - 32,000,000 | $720-1,280 | 20% |
-| 32,000,001 - 52,000,000 | $1,280-2,080 | 25% |
-| 52,000,001 - 80,000,000 | $2,080-3,200 | 30% |
-| Over 80,000,000 | Over $3,200 | 35% |
+| Monthly Taxable Income (VND) | Rate |
+|---|---|
+| Up to 10,000,000 | 5% |
+| Over 10,000,000 to 30,000,000 | 10% |
+| Over 30,000,000 to 60,000,000 | 20% |
+| Over 60,000,000 to 100,000,000 | 30% |
+| Over 100,000,000 | 35% |
 
 > These are **progressive brackets**: you pay the lower rate on the portion of income falling in each band, not the top rate on everything.
 
-### What Changed in 2026
+### What Changed
 
-Law No. 109/2025/QH15 (effective January 1, 2026 for employment income) introduced:
+Law No. 109/2025/QH15, in force from 1 July 2026 with salary rules applying to the whole 2026 tax year, introduced:
 
-- **Raised personal deduction thresholds**: the first increase since 2013, easing pressure on middle-income earners
-- **Clearer rules for remote/digital income**: better sourcing guidance for income paid by overseas employers
+- **Five brackets instead of seven**, with the 35% rate now starting over VND 100 million a month
+- **Raised deductions**: VND 15.5 million a month personal and VND 6.2 million per dependant (Resolution 110/2025/UBTVQH15, from 1 January 2026)
+- **New medical and tuition deductions** (see below)
+- **Clearer rules for remote and digital income**: better sourcing guidance for income paid by overseas employers
 - **High-tech sector incentives**: preferential treatment for qualifying technology professionals
-- **Updated dependent deduction amounts**: revised upward for the first time in over a decade
 
 ---
 
@@ -365,11 +364,15 @@ Law No. 109/2025/QH15 (effective January 1, 2026 for employment income) introduc
 
 ### Personal Deduction
 
-Every tax resident receives a personal deduction reducing monthly taxable income. The 2026 reforms raised this amount. The exact figure will be confirmed by implementing decree. Monitor official announcements for the final number.
+Every tax resident receives a personal deduction of **VND 15.5 million per month** (Resolution 110/2025/UBTVQH15, applying from 1 January 2026), up from VND 11 million.
 
-### Dependent Deductions
+### Dependant Deductions
 
-Qualifying dependents (children under 18, dependent parents, disabled relatives) each reduce your monthly taxable income by a fixed amount per person.
+Each qualifying dependant (children under 18, dependent parents, disabled relatives) reduces your monthly taxable income by **VND 6.2 million**. Under Circular 87/2026/TT-BTC, a dependant's own income cap is VND 3 million a month, and dependants must be registered by **31 December** of the tax year to count for that year. For 2026, that deadline is 31 December 2026, so register now if you have not already.
+
+### Medical and Tuition Deductions
+
+The new law also allows deductions for qualifying medical expenses (up to VND 23 million a year) and tuition (up to VND 24 million a year). These are generally claimed when you self-finalise, so keep invoices.
 
 ### Social Insurance Contributions
 
@@ -418,7 +421,9 @@ Most overseas pension income of a Vietnamese tax resident is included in worldwi
 
 ## Tax Treaties
 
-Vietnam has tax treaties with 80+ countries including the USA, UK, Australia, Germany, France, Japan, South Korea, and most EU nations.
+Vietnam has double tax treaties in force with more than 80 countries and territories, including the UK, Australia, Germany, France, Japan, South Korea, and most EU nations.
+
+**The United States is the notable exception.** Vietnam and the US signed an income tax treaty on 7 July 2015 and Vietnam ratified it, but the US Senate never has, so the treaty is not in force. There are no treaty withholding reductions and no residency tie-breaker for Americans in Vietnam; relief from double tax rests on the US foreign tax credit and foreign earned income exclusion.
 
 Treaty provisions commonly:
 
@@ -434,9 +439,9 @@ Treaty provisions commonly:
 
 Americans do not escape the IRS by living abroad.
 
-**Filing requirement:** US citizens and green card holders must file a US tax return regardless of residency, if income exceeds the filing threshold (~$14,600 for singles in 2026).
+**Filing requirement:** US citizens and green card holders must file a US tax return regardless of residency, if income exceeds the annual filing threshold.
 
-**Foreign Earned Income Exclusion (FEIE):** Qualifying US expats can exclude approximately $120,000-130,000 of foreign earned income from US tax (2026 amount, indexed annually).
+**Foreign Earned Income Exclusion (FEIE):** Qualifying US expats can exclude up to $132,900 of foreign earned income from US tax for 2026 (indexed annually).
 
 **Foreign Tax Credit (FTC):** Alternatively, claim a dollar-for-dollar credit for Vietnamese taxes paid against your US liability.
 
@@ -464,7 +469,7 @@ Key points:
 
 | Obligation | Deadline |
 |---|---|
-| Employer monthly PIT withholding | By the 20th of the following month |
+| Employer PIT withholding declaration | Quarterly, by the last day of the month after the quarter (since 1 July 2026) |
 | Annual employer PIT reconciliation | March 31 |
 | Individual annual PIT return | April 30 |
 | Self-employed quarterly PIT | 30th of month after quarter end |
@@ -3197,7 +3202,7 @@ Hoi An is a UNESCO World Heritage city: the preserved ancient town, lantern-lit 
     excerpt: 'Setting up a company in Vietnam as a foreigner is entirely possible, and in most sectors, you can own 100% of your business. This guide covers every structure option, the registration process, realistic costs, and the legal requirements you need to know before you start.',
     author: 'Vietnam Launchpad',
     date: '2026-02-01',
-    lastUpdated: '2026-10-26',
+    lastUpdated: '2026-12-17',
     readTime: '16 min read',
     category: 'Work & Business',
     ctaTitle: 'Ready to Register Your Company in Vietnam?',
@@ -3366,7 +3371,8 @@ Official government fees are minimal: under $100 total for most registrations.
 | Monthly accounting and bookkeeping | $200-500/month |
 | Annual audit (required above certain revenue thresholds) | $500-2,000/year |
 | Corporate tax filing | Included in accounting fee or $300-500 separately |
-| Business license tax (annual) | VND 3 million (~$120) for most companies |
+
+The annual business licence fee was abolished from 1 January 2026 (Resolution 198/2025/QH15), so there is no licence tax to budget for.
 
 ---
 
@@ -3421,7 +3427,7 @@ Registering a company in Vietnam does not automatically give you the right to wo
 
 The role of legal representative (director) is not on the list of exempt cases. The exemption depends on your own capital contribution.
 
-These rules are in Decree 219/2025/ND-CP today. From 5 December 2026, Decree 393/2026/ND-CP replaces it and keeps the VND 3 billion contribution test. Under Article 10, clause 4 of the new decree, your company files a notice at least 3 working days before you start work. You do not apply for an exemption certificate. Confirm your case with a licensed professional or your registration agent before you rely on it.
+These rules are in Decree 393/2026/ND-CP, in force since 5 December 2026, which replaced Decree 219/2025/ND-CP and keeps the VND 3 billion contribution test. Under Article 10, clause 4 of the decree, your company files a notice at least 3 working days before you start work. You do not apply for an exemption certificate. Confirm your case with a licensed professional or your registration agent before you rely on it.
 
 ---
 
