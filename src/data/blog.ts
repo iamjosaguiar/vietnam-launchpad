@@ -1044,10 +1044,13 @@ Already have a job offer from a licensed school? [Contact Vietnam Launchpad](/co
     excerpt: "Law No. 109/2025/QH15 brought the biggest personal income tax reforms in Vietnam since 2012. Here is what actually changed, what stayed the same, and what expats need to do now.",
     author: 'Vietnam Launchpad Team',
     date: '2026-01-08',
+    lastUpdated: '2026-12-17',
     readTime: '7 min read',
     category: 'Finance & Tax',
     content: `
-Vietnam's personal income tax rules changed significantly at the start of 2026. **Law No. 109/2025/QH15**, passed in late 2025, introduced the country's most substantial PIT reforms since 2012. If you are living and working in Vietnam, here is what you need to know.
+**Update, 17 December 2026:** The implementing rules are now settled. Deductions are VND 15.5 million a month personal and VND 6.2 million per dependant (Resolution 110/2025/UBTVQH15), the five new brackets in Article 9 of Law 109/2025/QH15 apply to the whole 2026 tax year, and Decree 253/2026/ND-CP plus Circular 87/2026/TT-BTC cover the detail. Dependant registration for 2026 closes 31 December 2026. See our updated [Vietnam Personal Income Tax guide](/guides/taxes) for the full tables.
+
+Vietnam's personal income tax rules changed significantly in 2026. **Law No. 109/2025/QH15**, passed in late 2025, introduced the country's most substantial PIT reforms since 2012. If you are living and working in Vietnam, here is what you need to know.
 
 ## The Core Change: Raised Deduction Thresholds
 
@@ -1057,7 +1060,7 @@ The previous personal deduction amount had not been updated since 2013, despite 
 
 **What this means in practice:** For expats earning in the mid-to-upper income range, the raised deductions will result in lower effective tax rates compared to 2025, even if gross income stays the same. The benefit is most pronounced for middle-income earners.
 
-Exact deduction amounts will be confirmed in implementing decrees expected in mid-2026.
+The amounts are confirmed: VND 15.5 million a month for the taxpayer and VND 6.2 million per dependant, applying from 1 January 2026.
 
 ## New Rules for Remote and Digital Income
 
@@ -1071,14 +1074,14 @@ The 2026 law introduces **clearer language on income sourcing for remote workers
 
 ## High-Tech and Innovation Sector Incentives
 
-A new category of **preferential tax treatment** has been introduced for qualifying professionals working in high-technology sectors, digital businesses, and innovation. The specific qualifying criteria are to be defined by implementing decree.
+A new category of **preferential tax treatment** has been introduced for qualifying professionals working in high-technology sectors, digital businesses, and innovation. The qualifying criteria are set out in Decree 253/2026/ND-CP, in force since 1 July 2026.
 
 If you work in technology, software development, or research and development, monitor this development - it could meaningfully reduce your effective tax rate.
 
 ## What Did NOT Change
 
 - **The 183-day tax residency threshold** - unchanged
-- **The progressive bracket structure** - still 5% to 35%
+- **The progressive rates** - still 5% to 35%, but now across five brackets instead of seven
 - **Non-resident flat rate** - still 20% on Vietnam-sourced income
 - **The basic mechanics** of how employment income is taxed - employer withholds monthly, annual reconciliation by April 30
 
@@ -1102,7 +1105,7 @@ Our consultants can walk through your specific situation and help you understand
 
 ---
 
-*Published January 2026. Implementing decrees for Law 109/2025 are expected mid-2026 and may clarify details noted above as pending.*
+*Published January 2026. Updated 17 December 2026 with the confirmed deduction amounts and implementing decree.*
     `
   },
 
