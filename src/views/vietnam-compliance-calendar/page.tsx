@@ -393,9 +393,9 @@ const MONTHS = [
         tags: ['tax'],
       },
       {
-        deadline: '31 Dec',
-        title: 'Dependant Registration Deadline',
-        detail: 'Register PIT dependants by 31 December 2027 for them to count in the 2027 tax year (Circular 87/2026/TT-BTC).',
+        deadline: '30 Dec',
+        title: 'Dependant Registration Deadline (safe date)',
+        detail: 'Register PIT dependants and submit supporting documents before 31 December 2027 for them to count in the 2027 tax year, so finish by 30 December 2027 to be safe (Decree 253/2026/ND-CP, Article 48(2)(a)).',
         freq: 'annual',
         tags: ['pit'],
       },
