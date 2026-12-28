@@ -1044,11 +1044,11 @@ Already have a job offer from a licensed school? [Contact Vietnam Launchpad](/co
     excerpt: "Law No. 109/2025/QH15 brought the biggest personal income tax reforms in Vietnam since 2012. Here is what actually changed, what stayed the same, and what expats need to do now.",
     author: 'Vietnam Launchpad Team',
     date: '2026-01-08',
-    lastUpdated: '2026-12-17',
+    lastUpdated: '2026-12-29',
     readTime: '7 min read',
     category: 'Finance & Tax',
     content: `
-**Update, 17 December 2026:** The implementing rules are now settled. Deductions are VND 15.5 million a month personal and VND 6.2 million per dependant (Resolution 110/2025/UBTVQH15), the five new brackets in Article 9 of Law 109/2025/QH15 apply to the whole 2026 tax year, and Decree 253/2026/ND-CP plus Circular 87/2026/TT-BTC cover the detail. Dependant registration for 2026 closes 31 December 2026. See our updated [Vietnam Personal Income Tax guide](/guides/taxes) for the full tables.
+**Update, 29 December 2026:** The implementing rules are now settled. Deductions are VND 15.5 million a month personal and VND 6.2 million per dependant (Resolution 110/2025/UBTVQH15), the five new brackets in Article 9 of Law 109/2025/QH15 apply to the whole 2026 tax year, and Decree 253/2026/ND-CP plus Circular 87/2026/TT-BTC cover the detail. Dependant registration for 2026 must be completed before 31 December 2026 under Decree 253/2026/ND-CP, Article 48(2)(a), so the safe date to finish is 30 December 2026. See our updated [Vietnam Personal Income Tax guide](/guides/taxes) for the full tables.
 
 Vietnam's personal income tax rules changed significantly in 2026. **Law No. 109/2025/QH15**, passed in late 2025, introduced the country's most substantial PIT reforms since 2012. If you are living and working in Vietnam, here is what you need to know.
 

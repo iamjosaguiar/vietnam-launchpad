@@ -290,7 +290,7 @@ See our full [Vietnam Tax Guide for Expats](/guides/taxes).`,
     excerpt: "Vietnam's biggest personal income tax reforms since 2012 now apply in full: five brackets, higher deductions, and finalisation deadlines expats need to know for 2027.",
     author: 'Vietnam Launchpad',
     date: '2026-01-15',
-    lastUpdated: '2026-12-17',
+    lastUpdated: '2026-12-29',
     readTime: '14 min read',
     category: 'Finance & Money',
     ctaTitle: 'Tax Questions About Vietnam?',
@@ -368,7 +368,7 @@ Every tax resident receives a personal deduction of **VND 15.5 million per month
 
 ### Dependant Deductions
 
-Each qualifying dependant (children under 18, dependent parents, disabled relatives) reduces your monthly taxable income by **VND 6.2 million**. Under Circular 87/2026/TT-BTC, a dependant's own income cap is VND 3 million a month, and dependants must be registered by **31 December** of the tax year to count for that year. For 2026, that deadline is 31 December 2026, so register now if you have not already.
+Each qualifying dependant (children under 18, dependent parents, disabled relatives) reduces your monthly taxable income by **VND 6.2 million**. Under Circular 87/2026/TT-BTC, a dependant's own income cap is VND 3 million a month. Decree 253/2026/ND-CP, Article 48(2)(a), requires dependants to be registered, with supporting documents submitted, **before 31 December** of the tax year to count for that year, so the safe date to finish is **30 December**. For 2026, register by 30 December 2026 if you have not already.
 
 ### Medical and Tuition Deductions
 
