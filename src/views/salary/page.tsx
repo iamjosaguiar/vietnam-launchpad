@@ -5,14 +5,14 @@ import { SALARY_ROLES, getAllSalaryCategories } from '@/data/salaryRoles';
 import { Link } from '@/i18n/config';
 
 export const metadata: Metadata = {
-  title: pageTitle('Expat Salary Guide Vietnam 2027'),
+  title: pageTitle('Expat Salary Guide Vietnam 2026'),
   description:
-    'Vietnam expat salary guide 2027. Local VND market rates and USD expat packages for 12 key roles - software engineers, teachers, managers, and more.',
+    'Vietnam expat salary guide 2026. Local VND market rates and USD expat packages for 12 key roles - software engineers, teachers, managers, and more.',
   alternates: buildAlternates('/salary'),
   openGraph: {
-    title: 'Expat Salary Guide Vietnam 2027',
+    title: 'Expat Salary Guide Vietnam 2026',
     description:
-      'Vietnam expat salary guide 2027. Local VND market rates and USD expat packages for 12 key roles.',
+      'Vietnam expat salary guide 2026. Local VND market rates and USD expat packages for 12 key roles.',
     type: 'website',
     images: ogImages,
   },
@@ -42,12 +42,12 @@ export default function SalaryListPage() {
   const collectionSchema = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'Vietnam Expat Salary Guide 2027',
+    name: 'Vietnam Expat Salary Guide 2026',
     url: 'https://www.vietnamlaunchpad.com/salary',
-    description: 'Vietnam expat salary guide 2027 - local VND market rates and USD expat packages by role.',
+    description: 'Vietnam expat salary guide 2026 - local VND market rates and USD expat packages by role.',
     hasPart: SALARY_ROLES.map((role) => ({
       '@type': 'WebPage',
-      name: `${role.title} Salary in Vietnam 2027`,
+      name: `${role.title} Salary in Vietnam 2026`,
       url: `https://www.vietnamlaunchpad.com/salary/${role.slug}`,
     })),
   };
@@ -77,7 +77,7 @@ export default function SalaryListPage() {
               <h1 className="text-5xl sm:text-6xl md:text-7xl font-display font-bold mb-6 leading-tight">
                 Vietnam Expat
                 <span className="block text-transparent bg-clip-text bg-gradient-to-r from-primary-300 via-primary-400 to-accent-400">
-                  Salary Guide 2027
+                  Salary Guide 2026
                 </span>
               </h1>
 

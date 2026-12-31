@@ -28,21 +28,21 @@ const verifiedOn = verifiedDates[verifiedDates.length - 1] ?? '2026-10-27';
 const lastVerified = lastVerifiedLine(verifiedOn);
 
 export const metadata: Metadata = {
-  title: pageTitle('Vietnam Visa Requirements 2027'),
+  title: pageTitle('Vietnam Visa Requirements 2026'),
   description: `Check Vietnam visa requirements for your nationality: who is visa-free and who needs an e-visa. E-visa available to citizens of all countries and territories. ${lastVerified}.`,
   keywords: [
     'vietnam visa requirements',
     'vietnam visa by nationality',
     'vietnam visa-free countries',
     'vietnam e-visa',
-    'vietnam entry requirements 2027',
-    'vietnam visa 2027',
+    'vietnam entry requirements 2026',
+    'vietnam visa 2026',
     '45 day visa free vietnam',
     'vietnam evisa eligible countries',
   ],
   alternates: buildAlternates('/visa'),
   openGraph: {
-    title: 'Vietnam Visa Requirements by Nationality 2027',
+    title: 'Vietnam Visa Requirements by Nationality 2026',
     description:
       'Who is visa-free and who needs an e-visa. E-visa available to citizens of all countries and territories. Check your nationality.',
     type: 'website',
@@ -67,7 +67,7 @@ const visaFreeTotal = VISA_COUNTRIES.filter((c) => c.visaFree).length;
 const collectionSchema = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
-  name: 'Vietnam Visa Requirements by Nationality 2027',
+  name: 'Vietnam Visa Requirements by Nationality 2026',
   url: 'https://www.vietnamlaunchpad.com/visa',
   description:
     'Check Vietnam visa requirements for your nationality: who is visa-free and who needs an e-visa. E-visa available to citizens of all countries and territories.',
@@ -232,7 +232,7 @@ export default function VisaIndexPage({ picker }: { picker?: React.ReactNode }) 
                 </Chip>
 
                 <h1 className="mb-4 font-display text-step-3 font-semibold text-ink nav:text-step-5">
-                  Vietnam Visa Requirements 2027
+                  Vietnam Visa Requirements 2026
                 </h1>
 
                 <p className="mb-6 max-w-[52ch] text-lead text-muted">

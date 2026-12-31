@@ -296,7 +296,7 @@ export default function VietnamExchangeRatesPage({ rates, economicData }: Awaite
                 </h3>
                 <ul className="space-y-2 list-none pl-0">
                   {[
-                    { name: 'Cost of Living in Vietnam 2027', href: '/guides/cost-of-living' },
+                    { name: 'Cost of Living in Vietnam 2026', href: '/guides/cost-of-living' },
                     { name: 'Company Setup in Vietnam', href: '/guides/company-setup-vietnam' },
                     { name: 'Tax Filing (PIT) for Expats', href: '/services/tax-filing' },
                     { name: 'Accounting & Bookkeeping Services', href: '/services/accounting-bookkeeping' },

@@ -32,8 +32,8 @@ export interface Guide {
 const guidesData: Record<string, Guide> = {
   'cost-of-living': {
     slug: 'cost-of-living',
-    title: 'Cost of Living in Vietnam 2027',
-    metaTitle: 'Cost of Living in Vietnam 2027',
+    title: 'Cost of Living in Vietnam 2026',
+    metaTitle: 'Cost of Living in Vietnam 2026',
     subtitle: 'From budget nomad to comfortable family life: real numbers, real context',
     excerpt: 'A realistic breakdown of monthly costs in Ho Chi Minh City, Hanoi, and Da Nang, covering rent, food, transport, healthcare, and everything in between.',
     author: 'Vietnam Launchpad',
@@ -3894,7 +3894,7 @@ Living in Vietnam while teaching online only for a foreign employer based outsid
 
 ---
 
-## Salary Ranges by Job Type (2027)
+## Salary Ranges by Job Type (2026)
 
 | Position | Monthly Salary |
 |---|---|

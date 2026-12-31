@@ -77,7 +77,7 @@ const STATIC_PAGES: readonly {
   },
   {
     path: '/vietnam-statistics',
-    title: 'Vietnam Economic Statistics & Market Data 2027',
+    title: 'Vietnam Economic Statistics & Market Data 2026',
     priority: 0.85,
     changefreq: 'daily',
   },
@@ -94,7 +94,7 @@ const STATIC_PAGES: readonly {
     priority: 0.85,
     changefreq: 'monthly',
   },
-  { path: '/visa', title: 'Vietnam Visa Requirements by Nationality 2027', priority: 0.9, changefreq: 'weekly' },
+  { path: '/visa', title: 'Vietnam Visa Requirements by Nationality 2026', priority: 0.9, changefreq: 'weekly' },
   {
     path: '/convert',
     title: 'VND Currency Converter - Convert to Vietnamese Dong',
@@ -109,7 +109,7 @@ const STATIC_PAGES: readonly {
   },
   {
     path: '/salary',
-    title: 'Expat Salary Guide Vietnam 2027 | Salaries by Role',
+    title: 'Expat Salary Guide Vietnam 2026 | Salaries by Role',
     priority: 0.85,
     changefreq: 'monthly',
   },
@@ -213,7 +213,7 @@ export function getSitemapEntries(): SitemapEntry[] {
   for (const slug of getAllVisaSlugs()) {
     const visa = getVisaCountry(slug);
     const title = visa
-      ? `Vietnam Visa for ${visa.nationality} Citizens 2027`
+      ? `Vietnam Visa for ${visa.nationality} Citizens 2026`
       : slug;
     entries.push(entry(`/visa/${slug}`, title, 0.85, 'monthly', blockDate(BLOCK_FILES.visas, slug)));
   }
@@ -240,7 +240,7 @@ export function getSitemapEntries(): SitemapEntry[] {
 
   for (const slug of getAllSalaryRoleSlugs()) {
     const role = getSalaryRole(slug);
-    const title = role ? `${role.title} Salary in Vietnam 2027` : slug;
+    const title = role ? `${role.title} Salary in Vietnam 2026` : slug;
     entries.push(
       entry(`/salary/${slug}`, title, 0.8, 'monthly', blockDate(BLOCK_FILES.salary, slug)),
     );

@@ -19,7 +19,7 @@ export async function loadData() {
 }
 
 export const metadata: Metadata = {
-  title: pageTitle('Vietnam Economic Statistics 2027'),
+  title: pageTitle('Vietnam Economic Statistics 2026'),
   description:
     'Live and curated Vietnam economic data: tourism arrivals, GDP, sector breakdown, FDI, and key growth industries. Updated daily from World Bank and VNAT.',
   keywords: [
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   ],
   alternates: buildAlternates('/vietnam-statistics'),
   openGraph: {
-    title: 'Vietnam Economic Statistics & Market Data 2027',
+    title: 'Vietnam Economic Statistics & Market Data 2026',
     description:
       'Live Vietnam economic data: tourism arrivals, GDP, sector breakdown, FDI, and key growth industries. Updated daily.',
     type: 'website',
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
 const pageSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
-  name: 'Vietnam Economic Statistics & Market Data 2027',
+  name: 'Vietnam Economic Statistics & Market Data 2026',
   description:
     'Live and curated Vietnam economic data: tourism arrivals, GDP, sector breakdown, FDI, and key growth industries. Updated daily from World Bank and VNAT.',
   url: 'https://www.vietnamlaunchpad.com/vietnam-statistics',
@@ -251,7 +251,7 @@ export default function VietnamStatisticsPage({ tourismTrend, economicData, sect
                       {[
                         { name: 'USD to VND Exchange Rate (Live)', href: '/vietnam-exchange-rates' },
                         { name: 'Vietnam Compliance Calendar', href: '/vietnam-compliance-calendar' },
-                        { name: 'Cost of Living in Vietnam 2027', href: '/guides/cost-of-living' },
+                        { name: 'Cost of Living in Vietnam 2026', href: '/guides/cost-of-living' },
                         { name: 'Company Setup in Vietnam', href: '/guides/company-setup-vietnam' },
                         { name: 'EFTA-Vietnam Free Trade Agreement', href: '/guides/efta-vietnam-free-trade-agreement' },
                         { name: 'Salary Calculator (PIT)', href: '/tools/salary-calculator' },
