@@ -83,7 +83,7 @@ const STATIC_PAGES: readonly {
   },
   {
     path: '/vietnam-compliance-calendar',
-    title: 'Vietnam Business Compliance Calendar 2026 | Tax & Filing Deadlines',
+    title: 'Vietnam Business Compliance Calendar 2027 | Tax & Filing Deadlines',
     priority: 0.85,
     changefreq: 'monthly',
   },
