@@ -1205,7 +1205,7 @@ export const servicesData: Record<string, ServiceData> = {
       },
       {
         question: 'What are the contribution rates?',
-        answer: 'Employer contributions: 17.5% of salary to SI, 3% to HI, 1% to UI - total 21.5%. Employee contributions: 8% to SI, 1.5% to HI, 1% to UI - total 10.5%. Contributions are capped at 20x the base salary (currently 36 million VND/month cap).'
+        answer: 'Employer contributions: 17.5% of salary to SI, 3% to HI, 1% to UI - total 21.5%. Employee contributions: 8% to SI, 1.5% to HI, 1% to UI - total 10.5%. Social and health insurance contributions are capped at 20 times the reference level (50.6 million VND/month from 1 July 2026).'
       },
       {
         question: 'Do foreign employees need social insurance?',
