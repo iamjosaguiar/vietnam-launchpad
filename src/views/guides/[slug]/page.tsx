@@ -120,7 +120,7 @@ export default function GuidePage({ slug, article }: { slug: string; article?: R
       '@type': 'Thing',
       name: guide.category,
     },
-    keywords: `${guide.title}, ${guide.category}, Vietnam expat, living in Vietnam 2026`,
+    keywords: `${guide.title}, ${guide.category}, Vietnam expat, living in Vietnam 2027`,
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': `${baseUrl}/guides/${guide.slug}`,

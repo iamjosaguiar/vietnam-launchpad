@@ -30,11 +30,11 @@ export async function generateMetadata({
   const expatMax = salaryRole.expatMonthlyUsd.max.toLocaleString();
 
   return {
-    title: pageTitle(salaryRole.metaTitle ?? `${salaryRole.title} Salary in Vietnam 2026`),
+    title: pageTitle(salaryRole.metaTitle ?? `${salaryRole.title} Salary in Vietnam 2027`),
     description: `${salaryRole.title} salaries in Vietnam: local market rates ${localMin}-${localMax} VND/month, expat packages $${expatMin}-$${expatMax}/month USD. Work permit requirements and top employers.`,
     alternates: buildAlternates(`/salary/${salaryRole.slug}`),
     openGraph: {
-      title: `${salaryRole.title} Salary in Vietnam 2026`,
+      title: `${salaryRole.title} Salary in Vietnam 2027`,
       description: `${salaryRole.title} salaries in Vietnam: local market rates ${localMin}-${localMax} VND/month, expat packages $${expatMin}-$${expatMax}/month USD.`,
       type: 'article',
       images: ogImages,
@@ -66,7 +66,7 @@ export default function SalaryRolePage({ role }: { role: string }) {
   const webPageSchema = {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
-    name: `${salaryRole.title} Salary in Vietnam 2026`,
+    name: `${salaryRole.title} Salary in Vietnam 2027`,
     url: `${baseUrl}/salary/${salaryRole.slug}`,
     description: `${salaryRole.title} salaries in Vietnam: local market rates and expat packages with work permit guidance.`,
     breadcrumb: {
@@ -137,7 +137,7 @@ export default function SalaryRolePage({ role }: { role: string }) {
                 <h1 className="text-4xl sm:text-5xl md:text-6xl font-display font-bold mb-6 leading-tight">
                   {salaryRole.title}
                   <span className="block text-transparent bg-clip-text bg-gradient-to-r from-primary-300 via-primary-400 to-accent-400">
-                    Salary in Vietnam 2026
+                    Salary in Vietnam 2027
                   </span>
                 </h1>
 

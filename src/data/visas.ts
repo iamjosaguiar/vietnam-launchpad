@@ -72,7 +72,7 @@ export const VISA_COUNTRIES: VisaCountry[] = [
     sources: [SRC_MOFA_LIST],
     topQueries: [
       'do british need a visa for vietnam',
-      'uk vietnam visa requirements 2026',
+      'uk vietnam visa requirements 2027',
       'how long can british stay in vietnam without a visa',
       'vietnam e-visa for uk citizens',
       'vietnam long stay visa british passport',
@@ -94,7 +94,7 @@ export const VISA_COUNTRIES: VisaCountry[] = [
     sources: [SRC_MOFA_LIST],
     topQueries: [
       'do americans need a visa for vietnam',
-      'us citizen vietnam visa 2026',
+      'us citizen vietnam visa 2027',
       'vietnam visa requirements usa',
       'vietnam e-visa american passport',
       'how long can an american stay in vietnam',
@@ -116,7 +116,7 @@ export const VISA_COUNTRIES: VisaCountry[] = [
     sources: [SRC_MOFA_LIST],
     topQueries: [
       'do australians need a visa for vietnam',
-      'vietnam visa australia 2026',
+      'vietnam visa australia 2027',
       'australian vietnam entry requirements',
       'vietnam e-visa for australians',
       'how long can australians stay in vietnam',
@@ -138,7 +138,7 @@ export const VISA_COUNTRIES: VisaCountry[] = [
     sources: [SRC_MOFA_LIST],
     topQueries: [
       'do canadians need a visa for vietnam',
-      'canada vietnam visa requirements 2026',
+      'canada vietnam visa requirements 2027',
       'vietnam visa for canadians',
       'vietnam e-visa canada',
       'living in vietnam as a canadian',
@@ -608,7 +608,7 @@ export const VISA_COUNTRIES: VisaCountry[] = [
     sources: [SRC_MOFA_LIST],
     topQueries: [
       'do japanese need visa for vietnam',
-      'japan vietnam visa requirements 2026',
+      'japan vietnam visa requirements 2027',
       'vietnam e-visa for japanese passport',
       'vietnamese trc for japanese nationals',
       'living in vietnam as a japanese expat',
@@ -902,7 +902,7 @@ export const VISA_COUNTRIES: VisaCountry[] = [
       'vietnam e-visa for indian passport',
       'do indians need visa for vietnam',
       'vietnam visa on arrival india',
-      'indian passport vietnam 2026',
+      'indian passport vietnam 2027',
     ],
   },
   {

@@ -34,7 +34,7 @@ export const SALARY_ROLES: SalaryRole[] = [
   {
     slug: 'software-engineer',
     title: 'Software Engineer / Developer',
-    metaTitle: 'Software Engineer Salary in Vietnam 2026',
+    metaTitle: 'Software Engineer Salary in Vietnam 2027',
     category: 'Technology',
     icon: '💻',
     localMonthlyVnd: { min: 15_000_000, max: 50_000_000 },
@@ -65,7 +65,7 @@ export const SALARY_ROLES: SalaryRole[] = [
   {
     slug: 'english-teacher',
     title: 'English Teacher (TEFL)',
-    metaTitle: 'English Teacher Salary in Vietnam 2026',
+    metaTitle: 'English Teacher Salary in Vietnam 2027',
     category: 'Education',
     icon: '📚',
     localMonthlyVnd: { min: 20_000_000, max: 50_000_000 },
@@ -96,7 +96,7 @@ export const SALARY_ROLES: SalaryRole[] = [
   {
     slug: 'marketing-manager',
     title: 'Marketing Manager',
-    metaTitle: 'Marketing Manager Salary in Vietnam 2026',
+    metaTitle: 'Marketing Manager Salary in Vietnam 2027',
     category: 'Business',
     icon: '📊',
     localMonthlyVnd: { min: 20_000_000, max: 60_000_000 },
@@ -127,7 +127,7 @@ export const SALARY_ROLES: SalaryRole[] = [
   {
     slug: 'accountant-finance-manager',
     title: 'Accountant / Finance Manager',
-    metaTitle: 'Finance Manager Salary in Vietnam 2026',
+    metaTitle: 'Finance Manager Salary in Vietnam 2027',
     category: 'Finance',
     icon: '🧾',
     localMonthlyVnd: { min: 15_000_000, max: 60_000_000 },
@@ -158,7 +158,7 @@ export const SALARY_ROLES: SalaryRole[] = [
   {
     slug: 'operations-manager',
     title: 'Operations Manager',
-    metaTitle: 'Operations Manager Salary in Vietnam 2026',
+    metaTitle: 'Operations Manager Salary in Vietnam 2027',
     category: 'Business',
     icon: '⚙️',
     localMonthlyVnd: { min: 20_000_000, max: 70_000_000 },
@@ -189,7 +189,7 @@ export const SALARY_ROLES: SalaryRole[] = [
   {
     slug: 'data-analyst',
     title: 'Data Analyst / Data Scientist',
-    metaTitle: 'Data Analyst Salary in Vietnam 2026',
+    metaTitle: 'Data Analyst Salary in Vietnam 2027',
     category: 'Technology',
     icon: '📈',
     localMonthlyVnd: { min: 15_000_000, max: 45_000_000 },
@@ -220,7 +220,7 @@ export const SALARY_ROLES: SalaryRole[] = [
   {
     slug: 'project-manager',
     title: 'Project Manager',
-    metaTitle: 'Project Manager Salary in Vietnam 2026',
+    metaTitle: 'Project Manager Salary in Vietnam 2027',
     category: 'Business',
     icon: '📋',
     localMonthlyVnd: { min: 20_000_000, max: 65_000_000 },
@@ -251,7 +251,7 @@ export const SALARY_ROLES: SalaryRole[] = [
   {
     slug: 'hospitality-manager',
     title: 'Hospitality Manager / Hotel Manager',
-    metaTitle: 'Hotel Manager Salary in Vietnam 2026',
+    metaTitle: 'Hotel Manager Salary in Vietnam 2027',
     category: 'Hospitality',
     icon: '🏨',
     localMonthlyVnd: { min: 20_000_000, max: 80_000_000 },
@@ -282,7 +282,7 @@ export const SALARY_ROLES: SalaryRole[] = [
   {
     slug: 'sales-manager',
     title: 'Sales Manager / Business Development',
-    metaTitle: 'Sales Manager Salary in Vietnam 2026',
+    metaTitle: 'Sales Manager Salary in Vietnam 2027',
     category: 'Business',
     icon: '🤝',
     localMonthlyVnd: { min: 20_000_000, max: 60_000_000 },
@@ -313,7 +313,7 @@ export const SALARY_ROLES: SalaryRole[] = [
   {
     slug: 'hr-manager',
     title: 'HR Manager / Human Resources',
-    metaTitle: 'HR Manager Salary in Vietnam 2026',
+    metaTitle: 'HR Manager Salary in Vietnam 2027',
     category: 'Business',
     icon: '👥',
     localMonthlyVnd: { min: 18_000_000, max: 55_000_000 },
@@ -344,7 +344,7 @@ export const SALARY_ROLES: SalaryRole[] = [
   {
     slug: 'logistics-supply-chain',
     title: 'Logistics / Supply Chain Manager',
-    metaTitle: 'Logistics Manager Salary in Vietnam 2026',
+    metaTitle: 'Logistics Manager Salary in Vietnam 2027',
     category: 'Operations',
     icon: '🚚',
     localMonthlyVnd: { min: 20_000_000, max: 65_000_000 },
@@ -375,7 +375,7 @@ export const SALARY_ROLES: SalaryRole[] = [
   {
     slug: 'graphic-designer-ux',
     title: 'Graphic Designer / UX Designer',
-    metaTitle: 'Graphic Designer Salary in Vietnam 2026',
+    metaTitle: 'Graphic Designer Salary in Vietnam 2027',
     category: 'Creative',
     icon: '🎨',
     localMonthlyVnd: { min: 10_000_000, max: 35_000_000 },

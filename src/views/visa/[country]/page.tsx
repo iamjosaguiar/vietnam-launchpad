@@ -104,7 +104,7 @@ export async function generateMetadata({
 
   return {
     ...(robots ? { robots } : {}),
-    title: pageTitle(`Vietnam Visa for ${data.nationality} Citizens 2026`),
+    title: pageTitle(`Vietnam Visa for ${data.nationality} Citizens 2027`),
     description: descriptionParts.join(' '),
     keywords: [
       `vietnam visa ${data.country.toLowerCase()}`,
@@ -115,7 +115,7 @@ export async function generateMetadata({
     ],
     alternates: buildAlternates(`/visa/${slug}`),
     openGraph: {
-      title: `Vietnam Visa for ${data.nationality} Citizens 2026`,
+      title: `Vietnam Visa for ${data.nationality} Citizens 2027`,
       description: descriptionParts.join(' '),
       type: 'article',
       url: `${baseUrl}/visa/${slug}`,
@@ -198,7 +198,7 @@ export default function VisaCountryPage({ country: slug }: { country: string }) 
   const webPageSchema = {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
-    name: `Vietnam Visa for ${data.nationality} Citizens 2026`,
+    name: `Vietnam Visa for ${data.nationality} Citizens 2027`,
     url: `${baseUrl}/visa/${slug}`,
     description: data.notes,
     breadcrumb: {

@@ -32,8 +32,8 @@ export interface Guide {
 const guidesData: Record<string, Guide> = {
   'cost-of-living': {
     slug: 'cost-of-living',
-    title: 'Cost of Living in Vietnam 2026',
-    metaTitle: 'Cost of Living in Vietnam 2026',
+    title: 'Cost of Living in Vietnam 2027',
+    metaTitle: 'Cost of Living in Vietnam 2027',
     subtitle: 'From budget nomad to comfortable family life: real numbers, real context',
     excerpt: 'A realistic breakdown of monthly costs in Ho Chi Minh City, Hanoi, and Da Nang, covering rent, food, transport, healthcare, and everything in between.',
     author: 'Vietnam Launchpad',
@@ -501,10 +501,10 @@ Once issued, all Vietnam-sourced income must be declared under this code.
 
   'healthcare': {
     slug: 'healthcare',
-    title: 'Healthcare and Insurance in Vietnam: Complete Expat Guide 2026',
+    title: 'Healthcare and Insurance in Vietnam: Complete Expat Guide 2027',
     metaTitle: 'Healthcare and Insurance in Vietnam',
     subtitle: 'Public vs private hospitals, insurance tiers, what to expect, and how to avoid being caught without cover',
-    excerpt: "Vietnam has excellent private hospitals in its major cities, but healthcare costs escalate quickly without the right insurance. This guide covers every option available to expats in 2026.",
+    excerpt: "Vietnam has excellent private hospitals in its major cities, but healthcare costs escalate quickly without the right insurance. This guide covers every option available to expats in 2027.",
     author: 'Vietnam Launchpad',
     date: '2026-01-15',
     lastUpdated: '2026-04-01',
@@ -718,8 +718,8 @@ Vietnam has seasonal dengue fever (no widely available vaccine, managed through 
 
   'digital-nomads': {
     slug: 'digital-nomads',
-    title: 'Digital Nomad in Vietnam 2026: The Honest Visa, Tax and Lifestyle Guide',
-    metaTitle: 'Digital Nomad in Vietnam 2026',
+    title: 'Digital Nomad in Vietnam 2027: The Honest Visa, Tax and Lifestyle Guide',
+    metaTitle: 'Digital Nomad in Vietnam 2027',
     subtitle: 'Vietnam still has no official digital nomad visa. Here is what is actually available, what is legal, and how to make it work.',
     excerpt: "Vietnam is one of Asia's top digital nomad destinations, but the legal situation is more nuanced than most guides admit. A clear-eyed breakdown of your real options.",
     author: 'Vietnam Launchpad',
@@ -942,7 +942,7 @@ The language barrier is real but improving. Basic Vietnamese phrases are appreci
 
   'renting': {
     slug: 'renting',
-    title: 'Renting an Apartment in Vietnam: Complete Expat Guide 2026',
+    title: 'Renting an Apartment in Vietnam: Complete Expat Guide 2027',
     metaTitle: 'Renting an Apartment in Vietnam',
     subtitle: 'Finding your place, avoiding scams, negotiating leases, and what to watch out for in every major city',
     excerpt: "Vietnam's rental market has no shortage of apartments, but finding the right one at the right price takes local knowledge. This guide covers everything from search to signing.",
@@ -1162,8 +1162,8 @@ Vietnamese law requires deposit return within a certain period, but enforcement 
 
   'banking': {
     slug: 'banking',
-    title: 'Banking in Vietnam for Foreigners 2026: A Practical Guide',
-    metaTitle: 'Banking in Vietnam for Foreigners 2026',
+    title: 'Banking in Vietnam for Foreigners 2027: A Practical Guide',
+    metaTitle: 'Banking in Vietnam for Foreigners 2027',
     subtitle: 'Opening accounts, sending money home, what banks will and will not do for expats, and the best alternatives',
     excerpt: "Opening a Vietnamese bank account as a foreigner is possible but requires the right documentation. Here's exactly what you need, which banks work best for expats, and the best alternatives if a local account is out of reach.",
     author: 'Vietnam Launchpad',
@@ -1351,8 +1351,8 @@ Vietnam's banking sector is rapidly digitizing. Cashless payment is increasingly
 
   'international-schools': {
     slug: 'international-schools',
-    title: 'International Schools in Vietnam 2026: The Complete Guide for Expat Families',
-    metaTitle: 'International Schools in Vietnam 2026',
+    title: 'International Schools in Vietnam 2027: The Complete Guide for Expat Families',
+    metaTitle: 'International Schools in Vietnam 2027',
     subtitle: 'Costs, curricula, top schools in HCMC and Hanoi, application timelines, and how to choose',
     excerpt: "Vietnam's international school sector has expanded significantly in recent years. Fees range from $10,000 to $38,000 per year. This guide covers every option so you can plan your family's move accurately.",
     author: 'Vietnam Launchpad',
@@ -1583,8 +1583,8 @@ Vietnam has several international university campuses (RMIT Vietnam, BUV: Britis
 
   'retirement': {
     slug: 'retirement',
-    title: 'Retiring in Vietnam 2026: The Honest Guide',
-    metaTitle: 'Retiring in Vietnam 2026',
+    title: 'Retiring in Vietnam 2027: The Honest Guide',
+    metaTitle: 'Retiring in Vietnam 2027',
     subtitle: "There's no retirement visa. Here's what long-term retirees actually do instead.",
     excerpt: "Vietnam doesn't have a retirement visa, and that surprises nearly everyone who researches it. This guide covers your real long-term stay options, the true cost of retirement, and what life as a retired expat in Vietnam looks like.",
     author: 'Vietnam Launchpad',
@@ -2196,8 +2196,8 @@ The first week is about practical setup. Week 2-4 shifts to:
 
   'buying-property': {
     slug: 'buying-property',
-    title: 'Buying Property in Vietnam as a Foreigner 2026: The Complete Guide',
-    metaTitle: 'Buying Property in Vietnam 2026',
+    title: 'Buying Property in Vietnam as a Foreigner 2027: The Complete Guide',
+    metaTitle: 'Buying Property in Vietnam 2027',
     subtitle: "50-year leaseholds, 30% quotas, Pink Books, and what the 2024 laws and the 2027 amendment mean for foreign buyers",
     excerpt: "Foreigners can legally buy property in Vietnam, but the rules are specific and the pitfalls are real. This guide covers the legal framework, the buying process, costs, and what has changed under the 2024 laws.",
     author: 'Vietnam Launchpad',
@@ -2421,7 +2421,7 @@ If you have Vietnamese citizenship or are of Vietnamese origin, seek specific ad
 
   'moving-with-family': {
     slug: 'moving-with-family',
-    title: 'Moving to Vietnam with Family: The Complete Guide for 2026',
+    title: 'Moving to Vietnam with Family: The Complete Guide for 2027',
     metaTitle: 'Moving to Vietnam with Family',
     subtitle: "Schools, childcare, bringing pets, family health insurance, and making it work with children",
     excerpt: "Moving internationally with a family adds layers of complexity to every decision. This guide addresses the specific questions families ask: schools, pets, childcare, family health cover, and child-friendly neighborhoods.",
@@ -2612,8 +2612,8 @@ The biggest social challenge is often for secondary-age children who leave estab
 
   'ho-chi-minh-city': {
     slug: 'ho-chi-minh-city',
-    title: "Ho Chi Minh City (Saigon) Expat Guide 2026",
-    metaTitle: 'Ho Chi Minh City Expat Guide 2026',
+    title: "Ho Chi Minh City (Saigon) Expat Guide 2027",
+    metaTitle: 'Ho Chi Minh City Expat Guide 2027',
     subtitle: "Vietnam's commercial capital: neighborhoods, costs, transport, schools, healthcare, and expat community",
     excerpt: "HCMC is where most expats land and where the majority stay. This guide covers everything about living in Vietnam's most dynamic city, from the best neighborhoods to the real cost of life here.",
     author: 'Vietnam Launchpad',
@@ -2808,8 +2808,8 @@ HCMC has one of Asia's most active and welcoming expat communities.
 
   'hanoi': {
     slug: 'hanoi',
-    title: "Hanoi Expat Guide 2026",
-    metaTitle: 'Hanoi Expat Guide 2026',
+    title: "Hanoi Expat Guide 2027",
+    metaTitle: 'Hanoi Expat Guide 2027',
     subtitle: "Vietnam's capital city: traditional, cultural, political, and different from HCMC in ways that matter",
     excerpt: "Hanoi is Vietnam's capital and has a distinct character from the south. Richer cultural heritage, cooler winters, worse air quality, and a more traditional atmosphere. This guide covers expat life in the north.",
     author: 'Vietnam Launchpad',
@@ -2975,8 +2975,8 @@ The Old Quarter street food scene is extraordinary. Weekend nights on Ta Hien St
 
   'da-nang': {
     slug: 'da-nang',
-    title: "Da Nang Expat Guide 2026",
-    metaTitle: 'Da Nang Expat Guide 2026',
+    title: "Da Nang Expat Guide 2027",
+    metaTitle: 'Da Nang Expat Guide 2027',
     subtitle: "Vietnam's rising third city: beaches, affordability, a growing nomad scene, and a more relaxed pace",
     excerpt: "Da Nang has become one of Vietnam's most popular expat destinations. Lower cost, beach access, improving infrastructure, with the honest trade-offs around healthcare, schools, and smaller social scene.",
     author: 'Vietnam Launchpad',
@@ -3196,7 +3196,7 @@ Hoi An is a UNESCO World Heritage city: the preserved ancient town, lantern-lit 
 
   'company-setup-vietnam': {
     slug: 'company-setup-vietnam',
-    title: 'How to Set Up a Company in Vietnam: The Complete Foreign Investor Guide (2026)',
+    title: 'How to Set Up a Company in Vietnam: The Complete Foreign Investor Guide (2027)',
     metaTitle: 'How to Set Up a Company in Vietnam',
     subtitle: 'LLC vs Representative Office, 100% foreign ownership, registration steps, costs, and timeline',
     excerpt: 'Setting up a company in Vietnam as a foreigner is entirely possible, and in most sectors, you can own 100% of your business. This guide covers every structure option, the registration process, realistic costs, and the legal requirements you need to know before you start.',
@@ -3473,7 +3473,7 @@ Yes. A joint venture (Vietnamese + foreign investor) is also possible. Some sect
 
   'trc-vietnam': {
     slug: 'trc-vietnam',
-    title: 'TRC Vietnam: Complete Guide to the Temporary Residence Card (2026)',
+    title: 'TRC Vietnam: Complete Guide to the Temporary Residence Card (2027)',
     metaTitle: 'Vietnam TRC: Temporary Residence Card',
     subtitle: 'What TRC means, who qualifies, all 3 application routes, required documents, and costs',
     excerpt: "TRC stands for Temporary Residence Card (The Tam Tru in Vietnamese), Vietnam's long-stay residency document for foreigners. This guide covers all three routes to a TRC, the full application process, what documents you need, and how long it takes.",
@@ -3894,7 +3894,7 @@ Living in Vietnam while teaching online only for a foreign employer based outsid
 
 ---
 
-## Salary Ranges by Job Type (2026)
+## Salary Ranges by Job Type (2027)
 
 | Position | Monthly Salary |
 |---|---|
@@ -3949,8 +3949,8 @@ The legal requirements in this guide are the same wherever you teach. The differ
 
   'marriage-registration': {
     slug: 'marriage-registration',
-    title: 'Getting Married in Vietnam: The Complete Marriage Registration Guide for Foreigners (2026)',
-    metaTitle: 'Getting Married in Vietnam 2026',
+    title: 'Getting Married in Vietnam: The Complete Marriage Registration Guide for Foreigners (2027)',
+    metaTitle: 'Getting Married in Vietnam 2027',
     subtitle: 'How to register a marriage in Vietnam, documents required, the process for foreign nationals, and getting your Vietnamese marriage certificate',
     excerpt: "Marriage registration in Vietnam for foreigners involves more paperwork than a domestic marriage, but the process is manageable if you know what to prepare. This guide covers the full registration process, required documents, where to apply, and how to get your certificate recognized internationally.",
     author: 'Vietnam Launchpad',
@@ -4164,7 +4164,7 @@ As of 2026, Vietnam does not legally recognize same-sex marriage. The National A
 
   'driving-vietnam': {
     slug: 'driving-vietnam',
-    title: 'Driving in Vietnam: Licenses, Car Rental, and Converting Your Foreign License (2026)',
+    title: 'Driving in Vietnam: Licenses, Car Rental, and Converting Your Foreign License (2027)',
     metaTitle: 'Driving in Vietnam for Foreigners',
     subtitle: 'Can you drive in Vietnam on your foreign license, how to convert it, renting a car, and motorbike rules',
     excerpt: "Can you drive in Vietnam on a US, UK, or international license? The answer is more complicated than most guides suggest. This page covers what is legally required, how to convert your foreign license, and everything you need to know about renting a car or motorbike in Vietnam.",
@@ -4402,7 +4402,7 @@ Key rules for driving/riding in Vietnam:
 
   'divorce-vietnam': {
     slug: 'divorce-vietnam',
-    title: 'Divorce in Vietnam: Complete Guide for Foreigners (2026)',
+    title: 'Divorce in Vietnam: Complete Guide for Foreigners (2027)',
     metaTitle: 'Divorce in Vietnam for Foreigners',
     subtitle: 'Mutual vs one-sided divorce, court process, asset division, child custody, and what happens to your TRC',
     excerpt: "Vietnam recognises two types of divorce: mutual (both parties agree) and one-sided (contested). This guide covers both processes in full: documents, courts, timelines, costs, and the immigration consequences for foreign nationals.",
@@ -4730,7 +4730,7 @@ There is no waiting period under Vietnamese law once the divorce decision is fin
 
   'property-registration': {
     slug: 'property-registration',
-    title: 'Vietnam Property Registration: Red Book, Pink Book, and How Title Works (2026)',
+    title: 'Vietnam Property Registration: Red Book, Pink Book, and How Title Works (2027)',
     metaTitle: 'Vietnam Property Registration Guide',
     subtitle: 'What the property documents actually are, how registration works step by step, and what foreign owners need to do differently',
     excerpt: "Vietnam property title is recorded in a certificate called the Pink Book (Sổ Hồng). This guide explains what it is, the difference from the old Red Book, the full registration process, required documents, costs, and what foreigners need to do differently.",
@@ -5268,8 +5268,8 @@ Note: Professional service fees (legal/consultant) are separate and vary by prov
 
   'hoi-an': {
     slug: 'hoi-an',
-    title: 'Hoi An Expat Guide 2026',
-    metaTitle: 'Hoi An Expat Guide 2026',
+    title: 'Hoi An Expat Guide 2027',
+    metaTitle: 'Hoi An Expat Guide 2027',
     subtitle: 'Living in Vietnam\'s ancient lantern city: UNESCO World Heritage town, digital nomads, and long-term expat retirees',
     excerpt: 'Hoi An is Vietnam\'s most atmospheric town: UNESCO-listed ancient streets, lantern-lit evenings, and one of the cheapest costs of living among Vietnam\'s expat destinations. This guide covers everything honest about living here long-term.',
     author: 'Vietnam Launchpad',
@@ -5453,8 +5453,8 @@ Hoi An's ancient town is walkable and bikeable. This is one of its genuine charm
 
   'nha-trang': {
     slug: 'nha-trang',
-    title: 'Nha Trang Expat Guide 2026',
-    metaTitle: 'Nha Trang Expat Guide 2026',
+    title: 'Nha Trang Expat Guide 2027',
+    metaTitle: 'Nha Trang Expat Guide 2027',
     subtitle: 'Beach city on Vietnam\'s south-central coast: growing international community, lower costs, honest trade-offs',
     excerpt: 'Nha Trang is Vietnam\'s most famous beach resort city. Beyond tourism, it has a genuine and growing expat community. This guide covers what life is really like here for long-term residents.',
     author: 'Vietnam Launchpad',
@@ -5615,8 +5615,8 @@ Post-2022, this community has changed significantly. The international mix in Nh
 
   'phu-quoc': {
     slug: 'phu-quoc',
-    title: 'Phu Quoc Expat Guide 2026',
-    metaTitle: 'Phu Quoc Expat Guide 2026',
+    title: 'Phu Quoc Expat Guide 2027',
+    metaTitle: 'Phu Quoc Expat Guide 2027',
     subtitle: "Vietnam's largest island: booming development, growing expat community, special visa rules",
     excerpt: 'Phu Quoc is Vietnam\'s island boom story. Massive tourism development, a special 30-day visa-free zone, and a growing community of expat retirees and remote workers. Here is the honest picture of island life.',
     author: 'Vietnam Launchpad',
@@ -5800,8 +5800,8 @@ This is the nature of a boom destination. The island is simultaneously more conv
 
   'da-lat': {
     slug: 'da-lat',
-    title: 'Da Lat Expat Guide 2026',
-    metaTitle: 'Da Lat Expat Guide 2026',
+    title: 'Da Lat Expat Guide 2027',
+    metaTitle: 'Da Lat Expat Guide 2027',
     subtitle: 'Vietnam\'s highland city: cool year-round climate, digital nomads, flower farms, and a life unlike any other Vietnamese city',
     excerpt: 'Da Lat sits at 1,500m altitude with a year-round cool climate utterly unlike the rest of Vietnam. It is growing as a digital nomad base and appeals to those who want Vietnamese life without extreme heat. Here is the honest picture.',
     author: 'Vietnam Launchpad',
@@ -5988,8 +5988,8 @@ Da Lat is also more culturally conservative and traditional than Vietnam's large
 
   'vung-tau': {
     slug: 'vung-tau',
-    title: 'Vung Tau Expat Guide 2026',
-    metaTitle: 'Vung Tau Expat Guide 2026',
+    title: 'Vung Tau Expat Guide 2027',
+    metaTitle: 'Vung Tau Expat Guide 2027',
     subtitle: "HCMC's beach escape: 90km from the city, oil and gas industry, long-established Western expat community",
     excerpt: 'Vung Tau is a beach city 90km from Ho Chi Minh City with a long history as home to Vietnam\'s offshore oil and gas industry. It has one of the most established Western expat communities outside HCMC. This is what life here is really like.',
     author: 'Vietnam Launchpad',
@@ -6169,8 +6169,8 @@ Vung Tau is heavily used as a weekend destination by HCMC residents. This has tw
 
   'hue': {
     slug: 'hue',
-    title: 'Hue Expat Guide 2026',
-    metaTitle: 'Hue Expat Guide 2026',
+    title: 'Hue Expat Guide 2027',
+    metaTitle: 'Hue Expat Guide 2027',
     subtitle: "Vietnam's imperial capital: Perfume River, UNESCO citadel, traditional culture, and a smaller, quieter expat life",
     excerpt: "Hue was Vietnam's imperial capital for nearly 150 years. It is a city of genuine historical depth, slower pace, and lower costs than Da Nang or HCMC. Here is what living here is really like for expats.",
     author: 'Vietnam Launchpad',
@@ -6369,7 +6369,7 @@ Hue is compact and relatively flat near the river:
 
   'efta-vietnam-free-trade-agreement': {
     slug: 'efta-vietnam-free-trade-agreement',
-    title: 'EFTA-Vietnam Free Trade Agreement (VEFTA): Business Guide 2026',
+    title: 'EFTA-Vietnam Free Trade Agreement (VEFTA): Business Guide 2027',
     metaTitle: 'EFTA Vietnam Free Trade Agreement',
     subtitle: 'Status, tariff schedules, rules of origin, and what the Iceland-Liechtenstein-Norway-Switzerland deal means for trade and investment',
     excerpt:
