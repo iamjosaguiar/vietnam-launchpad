@@ -128,7 +128,7 @@ export default function Footer({ children }: { children?: React.ReactNode }) {
                 </p>
               ))}
               <p className="m-0 text-ink">
-                &copy; {new Date().getFullYear()} Vietnam Launchpad. All rights reserved.
+                &copy; 2027 Vietnam Launchpad. All rights reserved. {/* Static build: update this copyright year every January. */}
               </p>
             </div>
             <button
