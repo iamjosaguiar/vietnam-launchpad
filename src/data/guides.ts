@@ -441,7 +441,7 @@ Americans do not escape the IRS by living abroad.
 
 **Filing requirement:** US citizens and green card holders must file a US tax return regardless of residency, if income exceeds the annual filing threshold.
 
-**Foreign Earned Income Exclusion (FEIE):** Qualifying US expats can exclude up to $132,900 of foreign earned income from US tax for 2026 (indexed annually).
+**Foreign Earned Income Exclusion (FEIE):** Qualifying US expats can exclude up to $137,300 of foreign earned income from US tax for 2027 (indexed annually).
 
 **Foreign Tax Credit (FTC):** Alternatively, claim a dollar-for-dollar credit for Vietnamese taxes paid against your US liability.
 

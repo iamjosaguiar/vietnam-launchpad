@@ -13,10 +13,10 @@ const PIT_BRACKETS = [
   { limit: Infinity, rate: 0.35 },
 ];
 
-const BASIC_SALARY = 2_340_000; // VND/month (July 2024 onwards)
-const SI_CAP = 20 * BASIC_SALARY; // 46,800,000 VND - SI/HI cap
-const REGIONAL_MIN_WAGE = 4_960_000; // Zone 1 minimum wage
-const UI_CAP = 20 * REGIONAL_MIN_WAGE; // 99,200,000 VND - UI cap
+const BASIC_SALARY = 2_530_000; // VND/month reference level (1 July 2026 onwards)
+const SI_CAP = 20 * BASIC_SALARY; // 50,600,000 VND - SI/HI cap
+const REGIONAL_MIN_WAGE = 5_700_000; // Region I minimum wage (1 January 2027 onwards)
+const UI_CAP = 20 * REGIONAL_MIN_WAGE; // 114,000,000 VND - UI cap
 const PERSONAL_DEDUCTION = 15_500_000; // VND/month - updated per PIT Law 109/2025, effective 1 Jan 2026
 const DEPENDENT_DEDUCTION = 6_200_000; // VND/month per dependent - updated per PIT Law 109/2025
 const USD_TO_VND = 25_450; // approximate - user can see this note
@@ -134,7 +134,7 @@ export default function SalaryCalculatorPage() {
                 Calculate your gross-to-net salary, PIT (personal income tax), and social insurance deductions in Vietnam.
               </p>
               <p className="text-sm text-white/40">
-                Updated for 2026: new 5-bracket PIT system + revised deductions (PIT Law 109/2025). Basic salary: 2,340,000 VND/month. For individual advice, consult our team.
+                Updated for 2026: new 5-bracket PIT system + revised deductions (PIT Law 109/2025). Reference level for social and health insurance: 2,530,000 VND/month (from 1 July 2026). Region I minimum wage: 5,700,000 VND/month (from 1 January 2027). For individual advice, consult our team.
               </p>
             </div>
           </div>
