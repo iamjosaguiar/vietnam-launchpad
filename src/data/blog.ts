@@ -18,6 +18,54 @@ export interface BlogPost {
 }
 
 export const blogPosts: Record<string, BlogPost> = {
+  'what-changes-vietnam-1-january-2027': {
+    slug: 'what-changes-vietnam-1-january-2027',
+    title: 'What Changes in Vietnam on 1 January 2027',
+    metaTitle: 'What Changes in Vietnam on 1 January 2027',
+    excerpt: 'Resolution 59 takes effect, regional minimum wages rise, and Decree 393 is already in force. What actually changes on 1 January 2027, and what does not.',
+    author: 'Vietnam Launchpad Team',
+    date: '2027-01-01',
+    lastUpdated: '2027-01-01',
+    readTime: '6 min read',
+    category: 'Visas & Immigration',
+    content: `
+1 January 2027 is a real date in several Vietnamese instruments, but only some of them create rights on the day. Here is what actually changes, what already changed in December, and what is still only direction.
+
+## Resolution 59 Takes Effect, But No New Visa Opens
+
+Resolution 59/2026/QH16, passed on 21 November 2026, takes effect on 1 January 2027 and runs to 31 December 2036. Article 11 provides for a controlled pilot of visa and residence rules for foreigners who work remotely, and for long-stay medical visitors.
+
+That is a framework, not an application. A draft implementing decree was published for comment in December 2026, proposing stays of up to 12 months, but as of 1 January 2027 no signed decree, income level, fee, start date or application form had been published, and the pilot still needs its own Government decision. There is no digital nomad visa to apply for yet, and it is not a Golden Visa. See our [2027 visa changes update](/blog/vietnam-visa-changes-2027), [Golden Visa guide](/guides/golden-visa-vietnam), [digital nomads guide](/guides/digital-nomads) and [retirement guide](/guides/retirement).
+
+## Decree 393 Is Already in Force
+
+The foreign worker rules in Decree 393/2026/ND-CP took effect on 5 December 2026, replacing Decree 219/2025/ND-CP. January is when employers feel it in renewals: 18 work permit exemption cases, the VND 3 billion owner test, and the notice route for owners and spouses. See our [Decree 393 update](/blog/vietnam-work-permit-exemptions-decree-393-2026), [working in Vietnam guide](/guides/working-in-vietnam) and [company setup guide](/guides/company-setup-vietnam).
+
+## Payroll Numbers Move on 1 January
+
+Regional minimum wages rise under Decree 399/2026/ND-CP: Region I VND 5.70 million, Region II VND 5.08 million, Region III VND 4.45 million and Region IV VND 4.04 million a month. The unemployment insurance ceiling, 20 times the regional minimum wage, rises to VND 114 million in Region I. The social and health insurance cap stays at VND 50.6 million, based on the VND 2.53 million reference level in place since 1 July 2026.
+
+Two new public holidays arrive later in 2027 under Law 52/2026/QH16, in force from 1 March 2027: 27 July and 24 November, taking the total to 13 paid days. Our [2027 compliance calendar](/vietnam-compliance-calendar) and [salary calculator](/tools/salary-calculator) carry the updated figures.
+
+## Tax: Nothing New on the Day, Finalisation Is the Test
+
+No new personal income tax rate starts on 1 January. The 5-bracket schedule and deductions of VND 15.5 million a month personal and VND 6.2 million per registered dependant applied across 2026, and dependants for 2026 had to be registered before 31 December 2026. Employer finalisation falls on 31 March 2027 and individual self-finalisation on 30 April 2027, with the calendar advising filing by 29 April because 30 April is Reunification Day. The business licence fee stays abolished. See our [personal income tax guide](/guides/taxes) and [compliance calendar](/vietnam-compliance-calendar).
+
+## What Does Not Change
+
+- The 90-day e-visa and the visa-free entry list are unchanged.
+- Temporary Residence Card routes are unchanged. Investor DT visas still run to a maximum of 5 years, with a DT1 residence card of up to 10 years.
+- Most employees still need a work permit or a documented exemption.
+- The standard corporate income tax rate is still 20%.
+
+If you are planning a move, a hire or a company setup this quarter, [book a free consultation](/contact) and we will map the route that exists today, not the one in the headlines.
+
+---
+
+*Published 1 January 2027. General information only, not legal or tax advice. Confirm current requirements before acting.*
+    `
+  },
+
   'vietnam-airbnb-apartment-rental-law-2027': {
     slug: 'vietnam-airbnb-apartment-rental-law-2027',
     title: "Is Airbnb Legal in Vietnam? The 2027 Apartment Rental Law: What's Official, and What Isn't",
@@ -1111,18 +1159,18 @@ Our consultants can walk through your specific situation and help you understand
 
   'vietnam-golden-visa-2026-update': {
     slug: 'vietnam-golden-visa-2026-update',
-    title: "Vietnam Golden Visa 2026: What We Know (And What We Don't)",
-    metaTitle: 'Vietnam Golden Visa 2026: What We Know',
-    excerpt: "Vietnam's proposed Golden Visa has been discussed since 2025. As of April 2026, there is still no legislation and no application process. Here is the current status and what long-term expats should do instead.",
+    title: "Vietnam Golden Visa 2027: What We Know (And What We Don't)",
+    metaTitle: 'Vietnam Golden Visa 2027: What We Know',
+    excerpt: "Vietnam has no Golden Visa programme in January 2027. Resolution 59 sets up a remote-worker pilot framework, but no application is open. Here is the current status and what to do instead.",
     author: 'Vietnam Launchpad Team',
     date: '2026-04-01',
-    lastUpdated: '2026-11-23',
+    lastUpdated: '2027-01-01',
     readTime: '5 min read',
     category: 'Visas & Immigration',
     content: `
-The Vietnam Golden Visa has been circulating in expat discussions for over a year. As of April 2026, the honest answer is: **it does not yet exist as an official, accessible programme**.
+The Vietnam Golden Visa has been circulating in expat discussions for over a year. As of 1 January 2027, the honest answer is: **it does not exist as an official, accessible programme**.
 
-**Update, 23 November 2026:** On 21 November 2026, the National Assembly passed a tourism resolution (Resolution 59/2026/QH16) that directs a controlled visa pilot for foreigners working remotely from 1 January 2027. This is not a Golden Visa programme, the pilot details have not been published, and current visa rules still apply. [Read our update on the 2027 visa changes](/blog/vietnam-visa-changes-2027).
+**Update, 1 January 2027:** Resolution 59/2026/QH16, passed on 21 November 2026, took effect today. It provides for a controlled pilot of visa and residence rules for foreigners who work remotely. This is not a Golden Visa programme. A draft implementing decree was published for comment in December 2026, but no signed decree, income level, fee, start date or application form had been published as of 1 January 2027, and current visa rules still apply. [Read our update on the 2027 visa changes](/blog/vietnam-visa-changes-2027) and our [Golden Visa guide](/guides/golden-visa-vietnam) for the investor routes that do exist.
 
 Here is the full picture.
 
@@ -1134,9 +1182,9 @@ The proposal described a potential long-stay visa (reportedly 5-10 years) for pe
 
 ## What Happened After the Proposal
 
-As of April 2026:
+As of 1 January 2027:
 
-- **No legislation has been passed**
+- **No Golden Visa legislation has been passed**
 - **No application process exists**
 - **No official government announcement** has confirmed timelines, requirements, or qualifying criteria
 - The proposal is still in discussion-and-consultation phase within government
@@ -1157,7 +1205,7 @@ The SVEC is not a residency option - you still cannot stay more than 90 consecut
 
 ## What Long-Term Expats Should Do Right Now
 
-Do not wait for the Golden Visa. For anyone wanting genuine long-term residency in Vietnam in 2026, the reliable options are:
+Do not wait for the Golden Visa. For anyone wanting genuine long-term residency in Vietnam in 2027, the reliable options are:
 
 **Option 1: Investment TRC**
 Invest in a Vietnamese company or approved vehicle to obtain an Investment Visa leading to TRC (1-5 years depending on investment level). The most secure and flexible long-term option for those with capital.
@@ -1178,7 +1226,7 @@ Realistically, for any Golden Visa programme to be operational:
 - Implementing regulations would follow (typically 6-12 months after legislation)
 - Application systems would need to be built
 
-A best-case scenario for an accessible Golden Visa programme is late 2026 to 2027. We will update this post when there is meaningful progress.
+No opening date has been announced for a Golden Visa programme, and the Resolution 59 pilot still needs implementing rules and a Government decision. We will update this post when there is meaningful progress.
 
 ## Our Recommendation
 
@@ -1188,7 +1236,7 @@ Do not put your Vietnam plans on hold waiting for a visa that may or may not arr
 
 ---
 
-*Last updated: April 2026. We monitor Vietnamese immigration developments closely and update our content when meaningful changes occur.*
+*Last updated: 1 January 2027. We monitor Vietnamese immigration developments closely and update our content when meaningful changes occur.*
     `
   },
 
