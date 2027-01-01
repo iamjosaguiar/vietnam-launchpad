@@ -13,10 +13,10 @@ const PIT_BRACKETS = [
   { limit: Infinity, rate: 0.35 },
 ];
 
-const BASIC_SALARY = 2_340_000; // VND/month (July 2024 onwards)
-const SI_CAP = 20 * BASIC_SALARY; // 46,800,000 VND - SI/HI cap
-const REGIONAL_MIN_WAGE = 4_960_000; // Zone 1 minimum wage
-const UI_CAP = 20 * REGIONAL_MIN_WAGE; // 99,200,000 VND - UI cap
+const BASIC_SALARY = 2_530_000; // VND/month reference level from 1 July 2026 (Decree 161/2026/ND-CP)
+const SI_CAP = 20 * BASIC_SALARY; // 50,600,000 VND - SI/HI cap
+const REGIONAL_MIN_WAGE = 5_700_000; // Region I minimum wage from 1 Jan 2027 (Decree 399/2026/ND-CP)
+const UI_CAP = 20 * REGIONAL_MIN_WAGE; // 114,000,000 VND - Region I UI cap
 const PERSONAL_DEDUCTION = 15_500_000; // VND/month - updated per PIT Law 109/2025, effective 1 Jan 2026
 const DEPENDENT_DEDUCTION = 6_200_000; // VND/month per dependent - updated per PIT Law 109/2025
 const USD_TO_VND = 25_450; // approximate - user can see this note
@@ -53,6 +53,7 @@ export default function SalaryCalculatorPage() {
   const [currency, setCurrency] = useState<'USD' | 'VND'>('USD');
   const [residency, setResidency] = useState<'resident' | 'non-resident'>('resident');
   const [dependents, setDependents] = useState(0);
+  const [foreignEmployee, setForeignEmployee] = useState(true);
 
   const result = useMemo(() => {
     const raw = parseFloat(grossInput.replace(/,/g, '')) || 0;
@@ -78,7 +79,7 @@ export default function SalaryCalculatorPage() {
     const uiBase = Math.min(grossVND, UI_CAP);
     const si = siBase * 0.08;
     const hi = siBase * 0.015;
-    const ui = uiBase * 0.01;
+    const ui = foreignEmployee ? 0 : uiBase * 0.01; // foreign employees are exempt from unemployment insurance
     const totalSI = si + hi + ui;
 
     const personalDed = PERSONAL_DEDUCTION;
@@ -90,7 +91,7 @@ export default function SalaryCalculatorPage() {
     const effectiveRate = grossVND > 0 ? (totalSI + pit) / grossVND : 0;
 
     return { gross: grossVND, si, hi, ui, totalSI, personalDed, dependentDed, taxableIncome, pit, pitBreakdown, net, effectiveRate };
-  }, [grossInput, currency, residency, dependents]);
+  }, [grossInput, currency, residency, dependents, foreignEmployee]);
 
   const usdGross = result ? (currency === 'USD' ? parseFloat(grossInput) : result.gross / USD_TO_VND) : 0;
 
@@ -100,7 +101,7 @@ export default function SalaryCalculatorPage() {
     name: 'Vietnam Salary Calculator',
     url: 'https://www.vietnamlaunchpad.com/tools/salary-calculator',
     description:
-      'Calculate your gross-to-net salary in Vietnam including PIT (personal income tax) and social insurance deductions. Free tool, 2026 rates.',
+      'Calculate your gross-to-net salary in Vietnam including PIT (personal income tax) and social insurance deductions. Free tool, 2027 rates.',
     applicationCategory: 'FinanceApplication',
     operatingSystem: 'Web',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
@@ -134,7 +135,7 @@ export default function SalaryCalculatorPage() {
                 Calculate your gross-to-net salary, PIT (personal income tax), and social insurance deductions in Vietnam.
               </p>
               <p className="text-sm text-white/40">
-                Updated for 2026: new 5-bracket PIT system + revised deductions (PIT Law 109/2025). Basic salary: 2,340,000 VND/month. For individual advice, consult our team.
+                Updated for 2027: 5-bracket PIT system and deductions (PIT Law 109/2025), reference salary 2,530,000 VND/month, Region I minimum wage 5,700,000 VND/month from 1 January 2027 (Decree 399/2026/ND-CP). For individual advice, consult our team.
               </p>
             </div>
           </div>
@@ -212,6 +213,17 @@ export default function SalaryCalculatorPage() {
                   )}
                 </div>
 
+                {residency === 'resident' && (
+                  <div className="mb-6">
+                    <label className="block text-sm font-medium text-gray-700 mb-2">Employee Type</label>
+                    <div className="grid grid-cols-2 gap-3">
+                      <button onClick={() => setForeignEmployee(true)} className={`px-4 py-3 rounded-xl text-sm font-medium border transition-all ${foreignEmployee ? 'bg-primary-600 text-white border-primary-600' : 'bg-white text-gray-600 border-gray-200 hover:border-primary-300'}`}>Foreign employee</button>
+                      <button onClick={() => setForeignEmployee(false)} className={`px-4 py-3 rounded-xl text-sm font-medium border transition-all ${!foreignEmployee ? 'bg-primary-600 text-white border-primary-600' : 'bg-white text-gray-600 border-gray-200 hover:border-primary-300'}`}>Vietnamese employee</button>
+                    </div>
+                    <p className="text-xs text-gray-400 mt-2">Foreign employees do not pay unemployment insurance. Vietnamese employees pay 1%, capped at 114,000,000 VND/month in Region I.</p>
+                  </div>
+                )}
+
                 {/* Dependents (resident only) */}
                 {residency === 'resident' && (
                   <div className="mb-6">
@@ -245,9 +257,9 @@ export default function SalaryCalculatorPage() {
                   <div className="space-y-1.5 text-xs text-gray-600">
                     <div className="flex justify-between"><span>Personal deduction</span><span className="font-medium">15,500,000 ₫/mo</span></div>
                     <div className="flex justify-between"><span>Per dependent</span><span className="font-medium">6,200,000 ₫/mo</span></div>
-                    <div className="flex justify-between"><span>SI contribution (employee)</span><span className="font-medium">8% (capped at 46.8M ₫)</span></div>
+                    <div className="flex justify-between"><span>SI contribution (employee)</span><span className="font-medium">8% (capped at 50.6M ₫)</span></div>
                     <div className="flex justify-between"><span>HI contribution</span><span className="font-medium">1.5% (same cap)</span></div>
-                    <div className="flex justify-between"><span>UI contribution</span><span className="font-medium">1% (capped at 99.2M ₫)</span></div>
+                    <div className="flex justify-between"><span>UI contribution</span><span className="font-medium">1% (Region I cap 114M ₫, Vietnamese employees)</span></div>
                   </div>
                 </div>
               </div>
@@ -298,7 +310,7 @@ export default function SalaryCalculatorPage() {
                             <span className="text-sm font-medium text-red-600">- {fmt(result.hi)}</span>
                           </div>
                           <div className="flex justify-between items-center px-5 py-3">
-                            <span className="text-sm text-gray-600">Unemployment Insurance (1%)</span>
+                            <span className="text-sm text-gray-600">Unemployment Insurance ({foreignEmployee ? 'exempt' : '1%'})</span>
                             <span className="text-sm font-medium text-red-600">- {fmt(result.ui)}</span>
                           </div>
                           <div className="flex justify-between items-center px-5 py-3 bg-red-50/50">
@@ -401,7 +413,7 @@ export default function SalaryCalculatorPage() {
         <section className="py-16 bg-gray-50">
           <div className="container mx-auto px-4 md:px-8">
             <div className="max-w-3xl mx-auto">
-              <h2 className="text-2xl font-display font-bold text-gray-900 mb-6">Vietnam PIT Rate Table (2024)</h2>
+              <h2 className="text-2xl font-display font-bold text-gray-900 mb-6">Vietnam PIT Rate Table (2027)</h2>
               <div className="rounded-2xl overflow-hidden border border-gray-200">
                 <table className="w-full text-sm">
                   <thead className="bg-primary-600 text-white">
@@ -412,13 +424,11 @@ export default function SalaryCalculatorPage() {
                   </thead>
                   <tbody className="divide-y divide-gray-100">
                     {[
-                      ['Up to 5,000,000', '5%'],
-                      ['5,000,001 - 10,000,000', '10%'],
-                      ['10,000,001 - 18,000,000', '15%'],
-                      ['18,000,001 - 32,000,000', '20%'],
-                      ['32,000,001 - 52,000,000', '25%'],
-                      ['52,000,001 - 80,000,000', '30%'],
-                      ['Above 80,000,000', '35%'],
+                      ['Up to 10,000,000', '5%'],
+                      ['10,000,001 - 30,000,000', '10%'],
+                      ['30,000,001 - 60,000,000', '20%'],
+                      ['60,000,001 - 100,000,000', '30%'],
+                      ['Above 100,000,000', '35%'],
                     ].map(([range, rate], i) => (
                       <tr key={i} className={i % 2 === 0 ? 'bg-white' : 'bg-gray-50'}>
                         <td className="px-4 py-3 text-gray-700">{range}</td>
@@ -428,7 +438,7 @@ export default function SalaryCalculatorPage() {
                   </tbody>
                 </table>
               </div>
-              <p className="text-xs text-gray-400 mt-3">Source: Law on Personal Income Tax No. 04/2007/QH12 (as amended). Rates apply to employment income for tax residents. Non-residents: flat 20%.</p>
+              <p className="text-xs text-gray-400 mt-3">Source: PIT Law 109/2025/QH15. Rates apply to employment income for tax residents, after deductions of 15,500,000 VND/month personal and 6,200,000 VND/month per registered dependant. Non-residents: flat 20%. Social and health insurance cap 50,600,000 VND/month; unemployment insurance cap 114,000,000 VND/month in Region I from 1 January 2027.</p>
             </div>
           </div>
         </section>

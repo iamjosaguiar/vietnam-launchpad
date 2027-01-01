@@ -2618,7 +2618,7 @@ The biggest social challenge is often for secondary-age children who leave estab
     excerpt: "HCMC is where most expats land and where the majority stay. This guide covers everything about living in Vietnam's most dynamic city, from the best neighborhoods to the real cost of life here.",
     author: 'Vietnam Launchpad',
     date: '2026-01-15',
-    lastUpdated: '2026-04-01',
+    lastUpdated: '2027-01-01',
     readTime: '14 min read',
     category: 'City Guides',
     ctaTitle: 'Planning to Move to Ho Chi Minh City?',
@@ -2627,7 +2627,9 @@ The biggest social challenge is often for secondary-age children who leave estab
     ctaLinkText: 'Book a Free Consultation',
     ctaSecondaryLink: '/services',
     ctaSecondaryText: 'View All Services',
-    content: `## Why Expats Choose HCMC
+    content: `> **Cost note, January 2027:** Rent and cost figures in this guide were checked in April 2026 and are indicative ranges, not quotes. Confirm current prices locally before budgeting or signing a lease.
+
+## Why Expats Choose HCMC
 
 Ho Chi Minh City (still widely called Saigon) is Vietnam's commercial, financial, and cultural engine. With a population of over 9 million in the city proper and 13 million in the greater metro area, it is the place where most of Vietnam's international business happens.
 
@@ -2814,7 +2816,7 @@ HCMC has one of Asia's most active and welcoming expat communities.
     excerpt: "Hanoi is Vietnam's capital and has a distinct character from the south. Richer cultural heritage, cooler winters, worse air quality, and a more traditional atmosphere. This guide covers expat life in the north.",
     author: 'Vietnam Launchpad',
     date: '2026-01-15',
-    lastUpdated: '2026-04-01',
+    lastUpdated: '2027-01-01',
     readTime: '12 min read',
     category: 'City Guides',
     ctaTitle: 'Moving to Hanoi?',
@@ -2823,7 +2825,9 @@ HCMC has one of Asia's most active and welcoming expat communities.
     ctaLinkText: 'Book a Free Consultation',
     ctaSecondaryLink: '/services',
     ctaSecondaryText: 'View All Services',
-    content: `## Hanoi vs HCMC: The Essential Difference
+    content: `> **Cost note, January 2027:** Rent and cost figures in this guide were checked in April 2026 and are indicative ranges, not quotes. Confirm current prices locally before budgeting or signing a lease.
+
+## Hanoi vs HCMC: The Essential Difference
 
 Hanoi and Ho Chi Minh City are the same country but genuinely different worlds. The comparison comes up constantly because most expats have to choose between them.
 
@@ -2981,7 +2985,7 @@ The Old Quarter street food scene is extraordinary. Weekend nights on Ta Hien St
     excerpt: "Da Nang has become one of Vietnam's most popular expat destinations. Lower cost, beach access, improving infrastructure, with the honest trade-offs around healthcare, schools, and smaller social scene.",
     author: 'Vietnam Launchpad',
     date: '2026-01-15',
-    lastUpdated: '2026-04-01',
+    lastUpdated: '2027-01-01',
     readTime: '11 min read',
     category: 'City Guides',
     ctaTitle: 'Considering Da Nang?',
@@ -2990,7 +2994,9 @@ The Old Quarter street food scene is extraordinary. Weekend nights on Ta Hien St
     ctaLinkText: 'Book a Free Consultation',
     ctaSecondaryLink: '/services',
     ctaSecondaryText: 'View All Services',
-    content: `## Why Da Nang Is Growing
+    content: `> **Cost note, January 2027:** Rent and cost figures in this guide were checked in April 2026 and are indicative ranges, not quotes. Confirm current prices locally before budgeting or signing a lease.
+
+## Why Da Nang Is Growing
 
 Five years ago, Da Nang was primarily a domestic tourism destination and a transit point for Hoi An. Today it is Vietnam's most talked-about city among digital nomads and expats looking for an alternative to the intensity of HCMC and the winters of Hanoi.
 
@@ -5047,13 +5053,13 @@ If you are in the process of getting your TRC, add VNeID registration to your to
   },
   'golden-visa-vietnam': {
     slug: 'golden-visa-vietnam',
-    title: 'Vietnam Golden Visa 2025: Long-Stay Visas for Investors and Skilled Professionals',
+    title: 'Vietnam Golden Visa 2027: What Exists, and What Does Not',
     metaTitle: 'Vietnam Golden Visa: Long Stay Visas',
-    subtitle: 'Vietnam now offers 5-year and 10-year visas for qualified investors, experts, and high-tech talent',
-    excerpt: 'Vietnam\'s 2024-2025 visa reforms introduced multi-year long-stay visas that function like a "golden visa" for qualified foreign nationals. Here is who qualifies, what the process looks like, and how it compares to the Temporary Residence Card.',
+    subtitle: 'There is no Golden Visa programme. Investor DT visas run to 5 years, and a DT1 residence card can run to 10 years',
+    excerpt: 'Vietnam has no official Golden Visa programme in January 2027. This guide sets out the real long-stay routes: investor DT visas and residence cards, expert categories, and the Resolution 59 remote-worker pilot status.',
     author: 'Vietnam Launchpad',
     date: '2026-01-15',
-    lastUpdated: '2026-04-12',
+    lastUpdated: '2027-01-01',
     readTime: '8 min read',
     category: 'Visas & Residency',
     ctaTitle: 'Ready to Apply for a Long-Stay Visa?',
@@ -5062,96 +5068,63 @@ If you are in the process of getting your TRC, add VNeID registration to your to
     ctaLinkText: 'Apply for Long-Stay Visa',
     ctaSecondaryLink: '/contact',
     ctaSecondaryText: 'Book a Free Consultation',
-    content: `## What Is Vietnam's "Golden Visa"?
+    content: `## Short Answer: There Is No Golden Visa Programme
 
-Vietnam does not use the term "golden visa" officially, but the 2024 amendments to the Law on Entry, Exit, Transit and Residence of Foreigners introduced two new long-stay visa categories that serve a similar purpose: the DT (investor) visa and the NN (expert/scientist/talent) visa, both available in 5-year and 10-year terms.
+As of 1 January 2027, Vietnam has **no official Golden Visa programme** and no Golden Visa application to lodge. Articles that describe a 5-year or 10-year Golden Visa you can buy are mixing up three different things: investor DT visas, Temporary Residence Cards (TRCs), and proposals that have not become an application route.
 
-These are not Temporary Residence Cards (TRCs). They are long-duration visas that allow continuous stays without visa runs, and they can be issued relatively quickly compared to the full TRC process.
-
----
-
-## Who Qualifies
-
-### Investor Visa (DT Visa)
-
-The DT visa is issued to foreign investors committing capital into Vietnam. The duration tiers are:
-
-| Investment Amount | Visa Duration |
-|---|---|
-| From VND 3 billion (~$120,000 USD) | Up to 5 years |
-| From VND 50 billion (~$2 million USD) | Up to 10 years |
-| High-tech or priority sector projects | Up to 10 years (lower thresholds may apply) |
-
-The investment must be registered and documented through a Vietnamese company or project with a proper investment registration certificate (IRC) or enterprise registration certificate (ERC).
-
-### Expert, Scientist, and Skilled Professional Visa (NN Visa)
-
-This category covers:
-
-- Foreign experts with specialist qualifications recognized by Vietnamese authorities (typically requiring a university degree plus 3+ years in the relevant field, or a postgraduate degree)
-- Scientists and researchers holding a doctorate or recognized research credentials
-- Skilled workers in sectors designated as high-priority by the government (technology, semiconductors, AI, renewable energy, and others)
-- Foreign employees of enterprises operating in hi-tech parks or economic zones
-
-Visa duration is typically 5 years for experts and up to 10 years for scientists and hi-tech workers in qualifying roles.
+What does exist is set out below. The longest ordinary investor document is not a 10-year visa. It is a **DT1 Temporary Residence Card, valid for up to 10 years**, for investors who meet the DT1 test.
 
 ---
 
-## Application Process
+## Investor DT Visas and Residence Cards
 
-### Step 1: Confirm Eligibility and Gather Documents
+Under the Law on Entry, Exit, Transit and Residence of Foreigners, investor categories are coded DT1 to DT4 by contributed capital, with DT1 and DT2 also covering qualifying incentive sectors or areas decided by the Government.
 
-Investor applicants need:
-- Investment registration certificate or enterprise registration with capital contribution record
-- Passport (minimum 12 months validity beyond intended visa end date)
-- Proof of capital contribution or investment approval
+| Category | Contributed capital test | Visa, maximum | Residence card, maximum |
+|---|---|---|---|
+| DT1 | VND 100 billion or more, or a qualifying incentive sector or area | 5 years | 10 years |
+| DT2 | VND 50 billion to under VND 100 billion, or a qualifying encouraged sector | 5 years | 5 years |
+| DT3 | VND 3 billion to under VND 50 billion | 3 years | 3 years |
+| DT4 | Under VND 3 billion | 1 year | No investor residence card |
 
-Expert/talent applicants need:
-- Degree certificates and work experience documentation (notarized and apostilled or consularized)
-- Employment contract or letter of engagement from a Vietnamese entity
-- A sponsoring organization in Vietnam (your employer, a hi-tech park, or an approved institution)
+These are legal ceilings, not guaranteed terms. The actual term also has to finish at least 30 days before your passport expires, and the immigration authority decides each case.
 
-### Step 2: Sponsoring Organization Submission
+Two practical points matter:
 
-Unlike tourist or business visas, long-stay visas under these categories require a sponsoring entity in Vietnam to submit an approval request to the Immigration Department (under the Ministry of Public Security) before the visa can be issued.
+- **VND 3 billion is the key threshold.** At or above it, DT3 opens a residence card of up to 3 years. Below it, DT4 is a visa of up to 1 year with no investor residence card.
+- **A visa, a residence card and permission to work are different things.** If you will also manage or work in the company, check the work permit or exemption position for your actual role under Decree 393/2026/ND-CP, in force since 5 December 2026.
 
-The sponsor submits a formal request letter, supporting documents, and the required forms. Processing by the Immigration Department typically takes 5-10 working days for the approval.
-
-### Step 3: Visa Issuance
-
-Once approved, the visa can be stamped at a Vietnamese embassy abroad or (in many cases) issued as an e-visa or stamp at a port of entry if you are already in Vietnam.
+See our [TRC guide](/guides/trc-vietnam) and [company setup guide](/guides/company-setup-vietnam) for how the investment and residence steps fit together.
 
 ---
 
-## Long-Stay Visa vs. Temporary Residence Card (TRC)
+## Experts and High-Tech Talent
 
-| Feature | Long-Stay Visa (DT/NN) | TRC |
-|---|---|---|
-| Duration | Up to 5 or 10 years | 1-5 years (varies by route) |
-| Multiple re-entry | Yes | Yes |
-| Bank account | Yes | Yes |
-| Processing time | 1-3 weeks | 2-4 weeks |
-| Requires work permit | Not always | Not for investment route |
-| Upgradeable to TRC | Yes | N/A |
+Expert and talent routes exist, but they are employer or institution sponsored categories tied to a real role, not a general long-stay visa you can apply for on your own. From 1 July 2026, UD1 and UD2 categories cover high-quality digital technology professionals and their immediate family, with visas of up to 5 years. That is a specialist hire route, not a digital nomad or Golden Visa route.
 
-The TRC remains the more settled long-term option: it functions as a quasi-resident card and is more widely accepted in administrative contexts (property purchase, hospital registration, etc.). Many investors and skilled professionals obtain the long-stay visa first, then upgrade to a TRC once their Vietnamese entity and documentation are fully established.
+If a Vietnamese employer is hiring you, the usual path is work permit or exemption first, then the matching visa or residence card. Start with our [working in Vietnam guide](/guides/working-in-vietnam).
 
 ---
 
-## Common Questions
+## Resolution 59 and the Remote-Worker Pilot
 
-**Can I apply from outside Vietnam?**
-Yes, through a Vietnamese embassy or consulate, once your sponsoring entity has obtained the immigration approval.
+Resolution 59/2026/QH16, passed on 21 November 2026, took effect on 1 January 2027 and runs to 31 December 2036. Article 11 provides for a controlled pilot of visa and residence rules for foreigners who work remotely, and for long-stay medical visitors.
 
-**Does the visa allow me to work?**
-The DT visa permits activities related to managing your investment. The NN visa is linked to your employment. You may still need a work permit exemption certificate or a standard work permit depending on your role and the activities you perform.
-
-**Can my family join me?**
-Dependants (spouse and minor children) can apply for visas under their own categories. They do not automatically receive the same long-stay terms but can usually obtain visas matching the duration of your stay.
+That is a framework, not an open application. A draft implementing decree was published for comment in December 2026, proposing stays of up to 12 months, but as of 1 January 2027 no signed decree, income level, fee, start date or application form had been published, and the pilot still needs its own Government decision. Do not plan a move around it yet. Our [2027 visa changes update](/blog/vietnam-visa-changes-2027) tracks the status.
 
 ---
 
-*Last updated April 2026. Visa rules in Vietnam change regularly. Confirm current requirements with a qualified immigration consultant before applying.*`,
+## What To Do Instead
+
+- **Investing VND 3 billion or more:** look at DT3 or above, then the residence card.
+- **Investing under VND 3 billion:** plan on a DT4 visa of up to 1 year, renewed as needed, and check work permission separately.
+- **Employed in Vietnam:** work permit or exemption, then visa or TRC.
+- **Married to a Vietnamese citizen:** marriage TRC, up to 3 years.
+- **Remote worker with no Vietnam employer:** there is no dedicated visa yet. The 90-day e-visa and visa-free entry rules are unchanged, and working for a foreign employer while in Vietnam still needs case-specific advice.
+
+---
+
+*Last updated 1 January 2027. Visa rules change regularly and category ceilings are not entitlements. Confirm current requirements with a qualified immigration consultant before applying.*`,
   },
   'company-setup-checklist': {
     slug: 'company-setup-checklist',
@@ -5274,7 +5247,7 @@ Note: Professional service fees (legal/consultant) are separate and vary by prov
     excerpt: 'Hoi An is Vietnam\'s most atmospheric town: UNESCO-listed ancient streets, lantern-lit evenings, and one of the cheapest costs of living among Vietnam\'s expat destinations. This guide covers everything honest about living here long-term.',
     author: 'Vietnam Launchpad',
     date: '2026-04-12',
-    lastUpdated: '2026-04-12',
+    lastUpdated: '2027-01-01',
     readTime: '8 min read',
     category: 'City Guides',
     ctaTitle: 'Considering Hoi An?',
@@ -5283,7 +5256,9 @@ Note: Professional service fees (legal/consultant) are separate and vary by prov
     ctaLinkText: 'Book a Free Consultation',
     ctaSecondaryLink: '/services',
     ctaSecondaryText: 'View All Services',
-    content: `## What Is Hoi An?
+    content: `> **Cost note, January 2027:** Rent and cost figures in this guide were checked in April 2026 and are indicative ranges, not quotes. Confirm current prices locally before budgeting or signing a lease.
+
+## What Is Hoi An?
 
 Hoi An is a small, remarkably well-preserved trading port town on Vietnam's central coast, 30km south of Da Nang. It is a UNESCO World Heritage Site. Its ancient town core of 15th-19th century merchant houses, temples, and covered Japanese Bridge has survived largely intact, which is extraordinary in a country that has been through so much upheaval.
 
@@ -5459,7 +5434,7 @@ Hoi An's ancient town is walkable and bikeable. This is one of its genuine charm
     excerpt: 'Nha Trang is Vietnam\'s most famous beach resort city. Beyond tourism, it has a genuine and growing expat community. This guide covers what life is really like here for long-term residents.',
     author: 'Vietnam Launchpad',
     date: '2026-04-12',
-    lastUpdated: '2026-04-12',
+    lastUpdated: '2027-01-01',
     readTime: '8 min read',
     category: 'City Guides',
     ctaTitle: 'Moving to Nha Trang?',
@@ -5468,7 +5443,9 @@ Hoi An's ancient town is walkable and bikeable. This is one of its genuine charm
     ctaLinkText: 'Book a Free Consultation',
     ctaSecondaryLink: '/services',
     ctaSecondaryText: 'View All Services',
-    content: `## What Is Nha Trang?
+    content: `> **Cost note, January 2027:** Rent and cost figures in this guide were checked in April 2026 and are indicative ranges, not quotes. Confirm current prices locally before budgeting or signing a lease.
+
+## What Is Nha Trang?
 
 Nha Trang is a coastal city of approximately 500,000 people on Vietnam's south-central coast, in Khanh Hoa province. It sits between mountains and a beautiful bay, with a long stretch of white-sand beach running through the city center.
 
@@ -5621,7 +5598,7 @@ Post-2022, this community has changed significantly. The international mix in Nh
     excerpt: 'Phu Quoc is Vietnam\'s island boom story. Massive tourism development, a special 30-day visa-free zone, and a growing community of expat retirees and remote workers. Here is the honest picture of island life.',
     author: 'Vietnam Launchpad',
     date: '2026-04-12',
-    lastUpdated: '2026-04-12',
+    lastUpdated: '2027-01-01',
     readTime: '8 min read',
     category: 'City Guides',
     ctaTitle: 'Moving to Phu Quoc?',
@@ -5630,7 +5607,9 @@ Post-2022, this community has changed significantly. The international mix in Nh
     ctaLinkText: 'Book a Free Consultation',
     ctaSecondaryLink: '/services',
     ctaSecondaryText: 'View All Services',
-    content: `## What Is Phu Quoc?
+    content: `> **Cost note, January 2027:** Rent and cost figures in this guide were checked in April 2026 and are indicative ranges, not quotes. Confirm current prices locally before budgeting or signing a lease.
+
+## What Is Phu Quoc?
 
 Phu Quoc is Vietnam's largest island, located in the Gulf of Thailand off the southwest coast of Vietnam, close to the Cambodian coast. It is part of Kien Giang province and has undergone one of the most dramatic development transformations in Southeast Asia over the past decade.
 
@@ -5806,7 +5785,7 @@ This is the nature of a boom destination. The island is simultaneously more conv
     excerpt: 'Da Lat sits at 1,500m altitude with a year-round cool climate utterly unlike the rest of Vietnam. It is growing as a digital nomad base and appeals to those who want Vietnamese life without extreme heat. Here is the honest picture.',
     author: 'Vietnam Launchpad',
     date: '2026-04-12',
-    lastUpdated: '2026-04-12',
+    lastUpdated: '2027-01-01',
     readTime: '8 min read',
     category: 'City Guides',
     ctaTitle: 'Considering Da Lat?',
@@ -5815,7 +5794,9 @@ This is the nature of a boom destination. The island is simultaneously more conv
     ctaLinkText: 'Book a Free Consultation',
     ctaSecondaryLink: '/services',
     ctaSecondaryText: 'View All Services',
-    content: `## What Makes Da Lat Different?
+    content: `> **Cost note, January 2027:** Rent and cost figures in this guide were checked in April 2026 and are indicative ranges, not quotes. Confirm current prices locally before budgeting or signing a lease.
+
+## What Makes Da Lat Different?
 
 Da Lat (Dalat) is unlike any other city in Vietnam. Located in the Central Highlands of Lam Dong province at 1,500 metres above sea level, it has a year-round cool, temperate climate (15-25°C) in a country where most cities are relentlessly hot and humid.
 
@@ -5994,7 +5975,7 @@ Da Lat is also more culturally conservative and traditional than Vietnam's large
     excerpt: 'Vung Tau is a beach city 90km from Ho Chi Minh City with a long history as home to Vietnam\'s offshore oil and gas industry. It has one of the most established Western expat communities outside HCMC. This is what life here is really like.',
     author: 'Vietnam Launchpad',
     date: '2026-04-12',
-    lastUpdated: '2026-04-12',
+    lastUpdated: '2027-01-01',
     readTime: '8 min read',
     category: 'City Guides',
     ctaTitle: 'Moving to Vung Tau?',
@@ -6003,7 +5984,9 @@ Da Lat is also more culturally conservative and traditional than Vietnam's large
     ctaLinkText: 'Book a Free Consultation',
     ctaSecondaryLink: '/services',
     ctaSecondaryText: 'View All Services',
-    content: `## What Is Vung Tau?
+    content: `> **Cost note, January 2027:** Rent and cost figures in this guide were checked in April 2026 and are indicative ranges, not quotes. Confirm current prices locally before budgeting or signing a lease.
+
+## What Is Vung Tau?
 
 Vung Tau is a coastal city at the tip of the Vung Tau peninsula, approximately 90km southeast of Ho Chi Minh City by road (or 1.5-2 hours by high-speed ferry from HCMC's Bach Dang ferry terminal). It is part of Ba Ria-Vung Tau province.
 
@@ -6175,7 +6158,7 @@ Vung Tau is heavily used as a weekend destination by HCMC residents. This has tw
     excerpt: "Hue was Vietnam's imperial capital for nearly 150 years. It is a city of genuine historical depth, slower pace, and lower costs than Da Nang or HCMC. Here is what living here is really like for expats.",
     author: 'Vietnam Launchpad',
     date: '2026-04-12',
-    lastUpdated: '2026-04-12',
+    lastUpdated: '2027-01-01',
     readTime: '8 min read',
     category: 'City Guides',
     ctaTitle: 'Considering Hue?',
@@ -6184,7 +6167,9 @@ Vung Tau is heavily used as a weekend destination by HCMC residents. This has tw
     ctaLinkText: 'Book a Free Consultation',
     ctaSecondaryLink: '/services',
     ctaSecondaryText: 'View All Services',
-    content: `## What Is Hue?
+    content: `> **Cost note, January 2027:** Rent and cost figures in this guide were checked in April 2026 and are indicative ranges, not quotes. Confirm current prices locally before budgeting or signing a lease.
+
+## What Is Hue?
 
 Hue (pronounced "Hway") is the capital of Thua Thien-Hue province in central Vietnam. It sits on the Perfume River (Song Huong), flanked by mountains to the west, and is approximately 100km north of Da Nang and 700km north of Ho Chi Minh City.
 
